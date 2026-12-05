@@ -1274,7 +1274,10 @@ mission "Gegno Assistance - Maintenance III"
 			
 			choice
 				`	(Wait things out and see if you're required for the cargo transport.)`
-				`	(Depart now to avoid delaying other operations.)`
+				`	(Depart now to avoid possibly delaying their operations.)`
+				
+				
+			
 
 
 # Hauling Series
