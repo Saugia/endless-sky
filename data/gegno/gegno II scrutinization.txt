@@ -147,20 +147,21 @@ mission "Gegno: Unexpected Drifters Disappear"
 
 
 mission "Gegno: Unloading Troubles"
+	landing
 	source "Tschyss"
 	to offer
 		"gegno: mining jobs" > 3
 		not "Gegno: A Major Miner Incident: offered"
 	on offer
 		conversation
-			`Through a wall of windows, you watch a large Gegno freighter docks with a nearby hangar entrance. As it does, you hear the not-so-subtle 'clack' once it makes contact with various docking clamps, some dust falling down on your area from the upper levels. A few Gegno exit the ship and leave to another part of the station, while a smaller group remains to unload cargo.`
-			`	Heavy crates of minerals are heaved out of the ship and onto shipping platforms to be moved elsewhere. You're somewhat surprised at how much time passes and the crew are still not yet finished emptying the vessel.`
-			`	Suddenly, a few of the Gegno stop unloading supplies and begin to debate with the others across from them. Other than the occasional grunts and snorts, you don't understand any of it, and you aren't sure if it's an argument or not.`
+			`The not-so-subtle 'clang' of a Gegno Freighter making contact with various docking clamps shakes the area you're presently in, some dust falling down from upper levels as they vibrate. A few Gegno exit a hangar bay nearby and leave to another part of the station, while a smaller group stays behind to unload cargo.`
+			`	Heavy crates of minerals are heaved out of the ship and onto shipping platforms to be moved elsewhere. The crew unload at a slow pace, not in any rush. As time goes on, it seems like they will take forever to empty the vessel.`
+			`	Suddenly, a few of the Gegno stop unloading supplies and begin to debate with one another. You don't understand any of it, and you aren't sure whether or not it's a discussion or an argument. Either way, nothing productive is coming of it.`
 			choice
-				`	(See if you can do anything.)`
+				`	(See if you can help somehow.)`
 				`	(Leave them be.)`
 					goto leave
-			`	You slowly walk up to the Gegno, and as you get closer, some of them, as well as ones hauling cargo a bit a ways from the ship, begin looking in your direction. An awkward silence ensues, until one of the Gegno that started the debate grunts and goes back into the ship. The rest then return to their work, as if the conversation never happened.`
+			`	You slowly walk up to the Gegno, and as you get closer, some of them begin looking in your direction, including those hauling crates. An awkward silence ensues until one of the Gegno that started the debate grunts and goes back into the ship. The rest then return to their work, as if the conversation never happened.`
 				decline
 			label leave
 			`	Their conversation continues, and one of the Gegno that started it storms off to some other place in the station. Not another moment passes before the rest of the crew get back to working as if nothing had happened.`
@@ -171,36 +172,36 @@ mission "Gegno: Repair Humor"
 	landing
 	source "Tschyss"
 	to offer
-		"gegno: mining jobs" > 6
+		"gegno: mining jobs" > 5
 		not "Gegno: A Major Miner Incident: offered"
 	on offer
 		event "gegno: dwindling workers"
 		conversation
-			`You come across a group of Gegno gathered around on of the partly constructed sections of the station. Next to them are a series of construction tools set up against the walls. From the looks of the area they're planning to work on, they're understaffed, and some of them don't seem very enthusiastic about the job to begin with.`
+			`You come across a group of Gegno gathered around one of the partly constructed sections of the station. Next to them is a series of construction tools set up against the walls. From the looks of the area they're planning to work on, they're understaffed, and some of them don't seem very enthusiastic about the job to begin with.`
 			choice
 				`	(Approach them and offer assistance.)`
 				`	(Continue on your way.)`
 					decline
-			`	The group is formed of Gegno with varying physique. Some of them appear to be the bulkier body type of many Vi, with a few others being the more slender type Scin often are. A majority of the rest are of the more average build you've seen common with the civilian population. Speaking in their deeper-toned voices to one another, they continue to ignore your approach. One Gegno punches another on the back of their neck suddenly, but the hit doesn't seem to phase them. A moment after, the others are looking in your direction.`
-			`	You gesture towards their supplies and the station interior, hoping they are able to understand your offer. One of the conversing Gegno stops and grunts at you, and continues to grunt in different manners as they turn to the rest. A few of them respond similarly, and they start mumbling. You aren't sure if they are upset at you, but instead of ignoring you, one of the more slender Gegno reaches for a large industrial-looking tool, and drops it down in front of you with a loud clang that reverberates down a nearby corridor.`
+			`	The group is formed of Gegno with varying physique. Some of them appear to be the bulkier body type similar to the Vi, with a few others being the more slender type the Scin are. A majority of the rest are of the more average build you've seen common in the civilian population. Speaking in their deep-toned voices with one another, they continue to ignore your approach. One Gegno randomly punches another on the back, who seems unphased. A moment later, they begin looking in your direction.`
+			`	You gesture towards their supplies and the station interior, hoping they are able to understand your offer. One of the conversing Gegno stops and grunts at you, and continues to grunt in different manners as they turn to the rest. A few of them respond similarly, and they start mumbling. You aren't sure if they are upset at you, but instead of ignoring you, one of the more slender Gegno reaches for a large industrial-looking tool, and drops it down in front of you with a loud 'clunk' that reverberates down a nearby corridor.`
 			choice
 				`	(Inspect the tool.)`
 				`	(Try and pick up the tool.)`
 					goto "lift tool"
 				`	(Do nothing.)`
 					goto nothing
-			`	The tool itself, on first glance, looks like a mangled mess of metal and appendages. You can see some sort of grip in the rear of it, and another on the underside of it. On what you presume is the front of it is a giant pair of scissor blades, or at least something akin to that. At the center of it, there are some radiator-like structures with rust marks. The Gegno that dropped the device makes a strange expression and snorts, as if they're judging how you look at the device.`
+			`	The tool itself, on first glance, looks like a mangled mess of metal and appendages. You can see some sort of grip in the rear of it, and another on the underside of it. On what you presume is the front of it is a giant pair of scissor blades, or at least something akin to that. At the center of it, there are some radiator-like structures with rust marks. The Gegno that dropped the device makes a strange expression and snorts as you look at the device.`
 				goto redirect
 
 			label "lift tool"
-			`	The group of Gegno watch you as you attempt to figure out how to grasp the device. There's some sort of handle on one side of it, but there's no way you can lift the whole thing from just that post. On the underside of it, there appears to be a different grip. You attempt to grap both handles, shifting your weight to lift. You can only raise it for a few seconds before it slams back down into the ground, as it is unexpectedly heavy and very awkward to hold. One of the larger Gegno grunts at you, and some of them begin chatting with one another.`
+			`	The group of Gegno watch you as you attempt to figure out how to grasp the device. There is some sort of handle on one side of it, but there is no way you can lift the whole thing with just that. On the underside of it, there appears to be a different grip. You attempt to grap both handles, shifting your weight to lift. You can only raise it for a few seconds before it slams back down into the ground, as it is unexpectedly heavy and very awkward to hold. One of the larger Gegno grunts at you, and some of them begin chatting with one another.`
 				goto redirect
 
 			label nothing
-			`	You decide not to do anything with the device. Other than it looking like a mangled mess of heavy parts, you aren't sure what it is or what it's used for. Some of the Gegno look onward, still waiting for you to do something, while others snort and jab at each other in strange ways.`
+			`	Other than it looking like a mangled mess of heavy parts, you aren't sure what the device is, or what it's used for. Some of the Gegno look onward, still waiting for you to do something, while others making snort-like sounds and jab at each other in strange ways.`
 
 			label redirect
-			`	A few more moments go by of the Gegno talking to one another, after which they then pick up their supplies and go to work on the yet-to-be-built parts of the station, leaving you behind without so much as a glance. At the very least, they humored you for a little bit, or perhaps it was that you were humorous to them.`
+			`	A few more moments go by of the Gegno talking to one another, after which they then pick up their supplies with no trouble at all. Heading to work on the yet-to-be-built parts of the station, they leave you behind without so much as a glance. At the very least, they humored you for a little bit, or perhaps it was you that was humorous to them.`
 				decline
 	on decline
 		event "gegno: zydee war escalates"
@@ -214,16 +215,16 @@ mission "Gegno: A Major Miner Incident"
 	destination "Ef Aourtdye"
 	clearance `After hailing the planet, there is a momentary silence followed by some static, or maybe what sounds like distant chatter. There is no response, but it seems the authorities have cleared you to land.`
 	to offer
-		"gegno: mining jobs" > 10
+		"gegno: mining jobs" > 8
 	on offer
 		event "gegno: tschyss breach"
 		conversation
-			`Yet another day is passing while you spend your time on this partially functional station. Although in some places the Gegno have built up on the interior, other places have begun to fall victim to a lack of maintenance, effectively making any progression on the station's construction net-neutral. Recent decline in activity only continues the trend, with there being even fewer Gegno on a given day than when you were first sent here. There's not much you have to say in it, as your interactions remain mostly limited to non-verbal communication with the dockworkers that haul the various mined minerals you've been delivering.`
+			`Yet another day is passing while you spend your time on this partially functional station. Although in some places the Gegno have built up the interior, others have begun to fall victim to a lack of maintenance, effectively making any progression on the station's construction net-neutral. Recent decline in personnel only continues the trend, with there being fewer Gegno than when you first arrived. Your interactions remain limited to non-verbal communication with the dockworkers that haul the various mined minerals you've been delivering.`
 
 			action
 				"gegno: tschyss repair timer" = "days since start"
-			`	Suddenly, you find yourself trying to fight for balance as it feels like the entire station suddenly shifted, with what sounds like booming thunder coming from below you. Several loose parts flail about, clanging against the walls and floors. After the rumbling stops, you look around to see the few nearby Gegno paused in thought of sorts, one of them actually falling to the ground with a thud. Faint sounds of deeply-pitched buzzers begin eminating from the halls, and most Gegno slowly begin marching down towards the source of the commotion.`
-			`	Surprisingly, there are a few Gegno that are much more energetic than you've seen, speaking with raised voices to the others and hurrying much faster. Out of the corner of your eye, you watch several pieces of structural debris float into view of some large windows.`
+			`	Suddenly, you find yourself trying to fight for balance as it feels like the entire station suddenly shifted, with what sounds like thunder coming from below you. Several loose parts of infrastructure flail about, clanging against the walls and floors. After the rumbling stops, you look around to see the few nearby Gegno paused in thought of sorts, one of them actually falling to the ground with a thud. Faint sounds of deeply-pitched buzzers begin eminating from the halls, and most Gegno slowly begin marching down towards the source of the commotion.`
+			`	There are a few Gegno that are much more energetic than you've seen, speaking with raised voices to the others and hurrying much faster around the section. Out of the corner of your eye, you watch several pieces of structural debris float into view of some of the station's large window panels.`
 			choice
 				`	(Follow the others and investigate what happened.)`
 					goto investigate
@@ -231,12 +232,14 @@ mission "Gegno: A Major Miner Incident"
 
 			action
 				set "gegno: refused tschyss help"
-			`	You're unsure what is occurring, but you decide not to get involved. The Gegno haven't really given you much of their time so far, and they might not want you to be involved in emergent matters to begin with. Or, it might be better to let them work it out on their own, which perhaps is more efficient. Keeping your attention focused to yourself and your ship is probably the best thing to do in this situation - at the very least, the station hasn't exploded. You aren't the only one, as there are the other Gegno seemingly not interested either, though they do glare at you occasionally.`
+			`	You're unsure what is occurring, but you decide not to get involved. The Gegno haven't really given you much of their time so far, and they might not want you to be involved in emergent matters to begin with. Or, it might be better to let them work it out on their own. Keeping your attention focused to yourself and your ship is probably the best thing to do in this situation.`
+			`	At the very least, the station hasn't exploded. You aren't the only one choosing not to act, as there are the other Gegno seemingly not interested either, though they do glare at you occasionally.`
 				decline
 
 			label investigate
-			`	Leaving the section you're in, you follow several Gegno rushing down the halls. As you do, you pass by other Gegno that are either not rushing, heading in other directions, or having conversations with one another on the side, occasionally peering at you. A few of the hurried Gegno also give you a quick glance as they march past you.`
-			`	After going down several hallways, you come to a large, open section of the station that branches into several directions. In the middle of the area are three Gegno in various attire standing around one of the station's support beams, leading others down the various corridors with the aid of tablet devices. Two of the Gegno are around the average civilian build, with one of them in gear similar to those you've seen cargo haulers wear, and the other in a much heavier gear set with various tools attached to it, like those who work on infrastructural maintenance. The third Gegno, larger in stature, you recognize one of those that have been addressing your work and opportunities at the job board.`
+			`	You follow several Gegno rushing down the halls, passying by some that are either not rushing, heading in other directions, or having conversations with one another on the side, occasionally peering at you. A few of the hurried Gegno also give you a quick glance as they march past.`
+			`	After going down several hallways, you come to a large, open section of the station that branches into several directions. In the middle of the area are three Gegno in various attire standing around one of the station's support beams, leading others down the various corridors with the aid of handheld devices.`
+			`	Two of the Gegno are around the average civilian build, with one of them in gear similar to those you've seen cargo haulers wear, and the other in a much heavier gear set with various tools attached to it, like those who work on station maintenance. The third Gegno, larger in stature, you recognize as the one that has been addressing your work and opportunities at the job board.`
 			
 			label leaders
 			choice
@@ -250,61 +253,63 @@ mission "Gegno: A Major Miner Incident"
 					goto transport
 				`	(Approach the one in maintenance gear.)`		
 
-			`	You walk up to the Gegno in heavy maintenance gear. For a few moments, they completely ignore you, continuing to give out directions to a few other Gegno that stop by. The two other leads then pause, beginning a discussion with one another in their deep-toned voices. The maintenance lead, after an awkward pause in the conversation between the others, then joins the discussion, though they don't directly look at the other two as they speak.`
-			`	Several grunts and exchanges later, they finally address you with a long, silent glare. Looking down to their tablet, they drag their large fingers around a few times, scrolling through various pages of information. Another Gegno comes up behind you in a lighter gear set, and the maintenance lead speaks to them briefly. Another awkward pause ensues, with the other Gegno looking at you, and then back at the lead, who instructs them to quickly escort you back down the corridor you came from.`
-			`	As you're escorted back down the halls, a few more Gegno along the way give you passing glares, and on occasion, the one escorting you grunts at them, though you're not sure in what manner. Once you're back in the bay your ship is parked in, your escort then hits you a few times to get your attention. "Istsemispi," they say, while holding their arms out and gesturing up and down.`
+			`	You walk up to the Gegno in heavy maintenance gear. For a few moments, they completely ignore you, continuing to give out directions to a few other Gegno that stop by. The two other leads are having a discussion in the backround, in which the maintenance lead eventually joins, speaking aloud though not making any eye contact with anyone.`
+			`	Several grunts and exchanges later, they finally address you with a long, silent glare. Looking down to their tablet, they drag their large fingers around a few times, scrolling through various pages of information. Yet another Gegno comes up behind you in a less-fancy gear set, and the maintenance lead speaks to them briefly. Another awkward pause ensues, with the new Gegno looking at you, and then back at the lead, who instructs them to quickly escort you back down the corridor you came from.`
+			`	As you're escorted back down the halls, a few more Gegno along the way give you passing glares, and on occasion, the one escorting you grunts at them. Once you're back in the bay your ship is parked in, your escort then hits you a few times to get your attention, almost bruising you. "Istsemispi," they say, while holding their arms out and gesturing up and down.`
 			choice
 				`	(Say nothing.)`
 					goto suit
 				`	(Try to mimic their speech.)`
-			`	"Ist semi spi", you say, trying to mimic the way the Gegno spoke the word, though you're sure you butchered the pronounciation somehow. "Istsemispi," the Gegno says again, gesturing once more, this time to their body. You're still unsure what they mean, which they clearly understand after a few more seconds pass by.`
+			`	"Ist semi spi", you say, trying to mimic the way the Gegno spoke the word, likely butchering the pronounciation. "Istsemispi," the Gegno says again, gesturing once more, this time to their body.`
 			
 			label suit
-			`	 Your escort then looks around the bay until they catch glimpse of another Gegno off in the corner on their own tablet and march over to them. Both speak a few words to one another, somewhat frustrated, until the tablet is handed to your escort, who walks back over to you while fiddling with it. They turn the display to you, and on it shows a sort of blueprint of the station interior, with some of the blocks being hatched off. From what you can gather, those are the sections that don't have a working atmosphere, which require you to wear your environmental suit. "Istsemispi," they say once more, pointing to their outfit, which at this point you figure out is referencing the suit. If they're requesting you to bring it, they must have some plan for you to assist them in one of those areas.`
+			`	 The Gegno looks around the bay until they catch glimpse of another off in the corner on their own tablet. Both speak a few words to one another, somewhat frustrated, until the tablet is handed to your escort, who walks back over to you while fiddling with it. They turn the display to you, and on it shows a sort of blueprint of the station interior, with some of the blocks being hatched off. From what you can gather, those are the sections that don't have a working atmosphere, which require you to wear your environmental suit.`
+			`"Istsemispi," they say once more, pointing to their outfit, which at this point you figure out is referencing the suit. If they're requesting you to bring it, they must have some plan for you to assist them in one of those areas.`
 			choice
 				`	(Retrieve your environment suit.)`
 				`	(Refuse to assist the Gegno and leave.)`
 					goto refuse
 
-			`	Given the Gegno are going this far to try and work you into the situation, you go back to your ship and equip your environment suit, prepared to help them with whatever they're needing assistance with. You're then escorted to the entrance of another docking bay, with red lights glowing all around. Waiting by it is a small group of Gegno, all wearing the same heavy equipment as the lead, who is also present. Some of them are equipped with strange, large tools, and a few others are surrounding a large crate of various other tools. It is eerily silent once the three of you arrive, several of them gazing in your direction.`
-			`	Not a word is said, and a few of them prepare to open the air lock to the hangar. With a few clanks and harsh metal sounds, the warning lights and buzzers go out, and the door opens, revealing the docking bay - or at least, where one is supposed to be. Instead, is a gaping hole into space, with tons of debris floating about. Drifting slowly away from the station in the distance is a large Gegno mining ship, with the front section dented and banged up.`
-			`	As you take in the environment, you watch as the Gegno immediately get to work. Some of them walk around, manually moving debris around, and others use their large tools to take apart certain devices. A few Gegno in the heaviest gear, including the lead, begin launching off towards the debris drifting outward into space using propulsion units. You look for a way to help them in their endeavours.`
+			`	Given the Gegno are going this far to try and work you into the situation, you go back to your ship and equip your environment suit, prepared to help them with whatever they're needing assistance with. You're then escorted to the entrance of another docking bay, with red lights glowing all around. In waiting is a small group of Gegno, all wearing the same heavy equipment as the maintenance lead, who is also present. Some of them are equipped with strange, large tools, and a few others are surrounding a large crate of various smaller ones.`
+			`	Not a word is said, and they prepare to open the air lock to the hangar. With a few clanks and harsh metal sounds, the warning lights and buzzers go out, and the door opens, revealing the docking bay - or at least, where one is supposed to be. Instead, there is a gaping hole into space, with tons of debris floating about. Drifting away from the station in the distance is a large Gegno mining ship, with the front section slighty mangled.`
+			`	As you take in the environment, the Gegno immediately get to work. Some of them walk about, manually moving debris around, and others use their large tools to take apart certain devices. A few Gegno in the heaviest gear, including the lead, begin launching off towards the debris drifting outward into space using propulsion units. You look for a way to help them in their endeavours.`
 			choice
 				`	(Try to help dismantle devices.)`
 				`	(Try to search for survivors.)`
 					goto survivors
 
-			`	You float over to aid the Gegno in dismantling various devices. They're using the many different tools to take apart valuable parts or intricate machinery, anywhere from computer displays to docking arms. They seem almost primal in their work, not giving regard to the fragility of such mechanisms and ripping them apart at a fast pace, throwing what they can salvage either aside or into the large basin from before. It's not your place to tell them they're being wasteful, though, or rather, you probably couldn't.`
+			`	You float over to aid the Gegno in dismantling various devices. They're using the many different tools to take apart valuable parts or intricate machinery, anything from computer systems to docking arms. They seem almost primal in their work, not giving regard to the fragility of such mechanisms, ripping them apart at a fast pace and throwing salvage either aside or into the large basin from before.`
 			`	Looking for something to operate, you come across a device that looks like a mangled mess of metal and appendages. Some sort of grip in is the rear of it, and another on the underside of it. On what you presume is the front of it is a giant pair of scissors, and some radiator-like structures are on the middle of it. Though it looks heavy, the lack of gravity makes lifting it no issue, and you eventually fiddle around with the device enough to get it to work, watching how others use similar ones to snap parts either off of the walls or in half.`
 				to display
 					not "Repair Humor: offered"
-			`	Looking for something to operate, you come across a device that you've seen before. It's the same heavy scissor-like device from when you previously had a run-in with a maintenance crew. This time, the lack of gravity makes it no issue to lift, and you eventually fiddle around with the device enough to get it to work, watching how others use similar ones to snap parts either off of the walls or in half.`
+			`	Looking for something to operate, you come across a device that you've seen before. It's the same heavy scissor-like device from when you previously had a run-in with a maintenance crew. This time, the lack of gravity makes it no issue to lift, and you eventually fiddle around with the device enough to get it to work, watching how others use similar ones to snap parts either in half or off of other infrastructure.`
 				to display
 					has "Repair Humor: offered"
-			`	You spend some time in the docking bay assisting the Gegno, eventually stacking up your own pile of salvaged parts. With each new part you add, at least one of the Gegno look into your direction, silently judging you - and your parts' - worth. At one point, a small squad, with the maintenance lead at the front, returns to the bay from outside, carrying several bodies with them, some suited and others suffering from exposure to the vacuum. Later on, other squads rotate crates in and out of the airlock after they're filled up with salvage, and one group eventually makes their way to you. From your pile of parts, they separate smaller ones systematically, taking them away without hesitation. Some more time passes, and a loud buzzer goes off again, with the Gegno returning to the airlock.`
+			`	You spend some time in the docking bay assisting the Gegno, eventually stacking up your own pile of salvaged parts. With each new part you add, at least one of the Gegno silently judge you - and your part's - worth. At one point, a small squad, with the maintenance lead at the front, returns to the bay from outside, carrying several bodies with them. Some are suited, while others are suffering from exposure to the vacuum.`
+			`	Additional squads rotate crates in and out of the airlock after they're filled up with salvage. From your pile of parts, they separate smaller ones systematically, taking them away without hesitation. Some more time passes, and a loud buzzer goes off again, with the Gegno returning to the airlock.`
 			choice
 				`	(Meet up with them.)`
 					goto meet
 				`	(Continue trying to find parts to salvage.)`
 			action
 				set "gegno: tschyss overtime"
-			`	Ignoring the call back to the door, you continue to look around for parts to save. The several Gegno now at the airlock stare you down in tired or lazy expressions, and one of them begins heading in your direction, possibly frustrated. Before they reach you, however, another Gegno from behind you starts collecting parts of their own nearby you, continuing their work as well. The group looks at one another, and are surprised to see even the maintenance lead grab their own set of tools and begin dismantling nearby systems. Your choice to continune seems to have inspired other Gegno to put extra work into their efforts, and the operation lasts a bit longer.`
+			`	Ignoring the call back to the door, you continue to look around for parts to save. The several Gegno now at the airlock stare you down in presumably lazy expressions, and one of them begins heading in your direction, possibly frustrated. Before they reach you, however, another Gegno from behind you starts collecting more parts. The group looks at one another, and are surprised to see even the maintenance lead grab their own set of tools and continue dismantling nearby systems. Your choice to continue seems to mirror that of a few others, and the operation lasts a bit longer.`
 				goto meet
 
 			label survivors
-			`	You shuffle yourself around the bay, looking for any bodies among the floating debris. If there were any unlucky Gegno not prepared for the incident, they easily could have been launched into space, possibly even without the proper gear. Rather than dwell on the thought, you continue looking for Gegno that could have been launched back further into the bay. The lack of gravity makes it somewhat easy to move the larger obstructive parts, but there are still several places where the buildup is impossible to take apart, at least without the proper equipment.`
-			`	That said, there are a good amount of Gegno going about and salvaging what they can in the form of machinery, computers and the likes, though they aren't exactly careful about it, using various strange-looking devices to dismantle things in hazardous manners.`
+			`	You shuffle yourself around the bay, looking for any bodies among the floating debris. If there were any unlucky Gegno not prepared for the incident, they easily could have been launched into space, possibly even without the proper gear. Rather than dwell on the thought, you continue looking for Gegno that could have been launched back further into the bay. The lack of gravity makes it somewhat easy to move the larger obstructive parts, but there are still several places where the buildup is impossible to move apart, at least without the proper equipment.`
+			`	A decent amount of other Gegno are salvaging what they can in the form of machinery, computers and the likes - though they aren't exactly careful about it, using various strange-looking devices to dismantle things with little delicacy.`
 				to display
 					not "Repair Humor: offered"
-			`	That said, there are a good amount of Gegno going about and salvaging what they can in the form of machinery, computers and the likes, though they aren't exactly careful about it, ripping things apart aggressively. You notice some of them are using the large, scissor-like machine you've encountered from your previous encounter with a maintenance crew.`
+			`	A decent amount of Gegno going are salvaging what they can in the form of machinery, computers and the likes - though they aren't exactly careful about it, ripping things apart aggressively. You notice some of them are using the large, scissor-like machine you've encountered from your previous encounter with a maintenance crew.`
 				to display
 					has "Repair Humor: offered"
-			`	Out of the corner of your eye, you notice a humanoid mass floating in a dimly lit part of the bay. Carefully following along the wall of the bay, you make your way over to the figure. Upon closer inspection, it is simply an empty environment suit, showing no signs of occupation. Turning to the right, you see two more empty suits hiding behind several large spars jammed against the wall. They were probably part of some storage section that held gear, but as you ponder the thought, a shadow briefly moves in the background. Trapped behind the mess of infrastructure is a third suit, which a Gegno is clearly within.`
+			`	Out of the corner of your eye, you notice a humanoid mass floating in a dimly lit part of what remains of the bay. Carefully following along the wall, you make your way over to the figure. Upon closer inspection, it is simply an empty environment suit, showing no signs of occupation. Turning to the right, you see two more empty suits hiding behind several large spars jammed against the wall. They could have been part of some storage section that held gear, but as you ponder the thought, a shadow briefly moves. Trapped behind the mess of infrastructure is a fourth suit, clearly occupied by a Gegno.`
 			choice
 				`	(Try to help them escape.)`
 					goto rescue
 				`	(Signal the other Gegno for help.)`
-			`	Looking around, you try and get the attention of other Gegno for help. At first, any within your vicinity seem too focused in whatever they're doing. You try waving, gesturing, even banging on the heavy metal before you, but nothing seems to get their attention. The trapped Gegno barely seems to be moving, and in the darkness it's hard to tell if they're even alive. If they are, they might not have much longer.`
+			`	At first, any within your vicinity seem too focused in whatever they're doing to notice you. You try waving, gesturing, even banging on the heavy metal before you, but nothing seems to get their attention. The trapped Gegno is barely moving, and in the darkness, it's hard to tell if they're alive or not. If they are, they might not have much longer.`
 			choice
 				`	(Try to get to the body.)`
 					goto rescue
@@ -313,35 +318,37 @@ mission "Gegno: A Major Miner Incident"
 				goto save
 
 			label rescue
-			`	Amongst the debris you try and look for a way to free the body. Some smaller scrap metals are easy to push aside, however, the larger parts are much more difficult to budge. After a few good tugs and jerks, you manage to move away something akin to a large grated frame, but the large spars still remaining deeply impale the wall. There's no way you can move them on your own. Though it's a futile effort, you try all that you can to find a way to move one of them at least a bit, until you realize that the Gegno have noticed your efforts. Notably, the maintenance lead has returned, and is speeding over to your location with their propulsion gear.`
+			`	Amongst the debris you try and look for a way to free the body. Some smaller scrap metals are easy to push aside, however the larger parts are much more difficult to budge. After a few good tugs and jerks, you manage to move away something akin to a large grated frame, but the large spars still remain deeply impaled in the wall. There's no way you can move them on your own. Though it's a futile effort, you try all that you can to find a way to move one of them at least a bit, until you realize that the Gegno have noticed your efforts. Notably, the maintenance lead has returned, and is speeding over to your location with their propulsion gear.`
 
 			label save
 			action
 				set "gegno: tschyss rescue"
-			`	The lead Gegno floats up to you, giving you a deep stare for a quick moment from behind their visor. They move closer to the gap in the station, forcing you to move a bit out of their way, as they shine lights onto the body within, revealing the Gegno fully. Signaling their crew, others come over and begin using their machines to move parts away until the lead is able to get to the body.`
+			`	The lead Gegno floats up to you, giving you a deep stare for a quick moment from behind their visor. They move closer to the gap in the station, forcing you aside as they shine a few lights onto the body within. Signaling their crew, others come over and begin using their machines to move parts away until the lead is able to get to the body.`
 			choice
 				`	(Offer to assist them.)`
 				`	(Continue looking for survivors.)`
-			`	At this point, the lead and their crew put all their attention into the body, and the Gegno once again completely ignore you, focused only on their tasks. You spend a bit more time continuing to look for any survivors, though you're unable to find any more. You don't have time to wonder if that's a good or bad sign, as a loud buzzer goes off and the Gegno begin returning to the airlock, a few escorting you with them.`
+			`	At this point, the lead and their crew put all their attention into the effort, and the Gegno once again completely ignore you, focused only on their task. You spend a bit more time continuing to look for other survivors, though you're unable to find any more. A loud buzzer then goes off, and the Gegno begin returning to the airlock, a few escorting you to it.`
 
 			label meet
 			action
 				set "gegno: bay redirect"
-			`	Finally, you gather with the Gegno at the airlock, having done what you can in the current situation. As you wait for them to work the door, a huge Gegno cargo ship slowly pulls up to the bay, and out from it pours a much larger group of Gegno than the ones you're with, all wearing even more advanced-looking gear and much more intricate power suits. They move with a swiftness and precision several levels beyond what you saw before.`
-			`	Back inside the station, you're escorted back to where your ship is docked. The maintenance lead then approaches you personally, fully acknowledging you for the first time. They lean down beside you on one knee, and with a fist, pound on the back of your neck, which almost makes you fall forward. You're not sure what that means, though if they actually wanted to knock you to the ground, they very easily would have done so. With one last look, they walk away with the group of Gegno, many of whom are hitting one another or snorting loudly. Though some still remain cold and silent, the sight of enthusiasm from the rest is certainly something you're not used to.`
+			`	Finally, you gather with the Gegno at the airlock, having done what you can in the current situation. As you wait for them to work the door, a huge cargo ship slowly pulls up to the bay, and out from it pours a much larger group of Gegno than the ones you're with, all wearing even more advanced-looking gear. They move with a swiftness and precision several levels beyond what you've seen thus far.`
+			`	Back inside the station, you're escorted back to where your ship is docked. The maintenance lead then approaches you personally, fully acknowledging you for the first time. They lean down beside you on one knee, and with a fist, pound on the back of your neck, which almost makes you fall forward.`
+			`	You're not sure what that means, though if they actually wanted to knock you to the ground, they very easily would have done so. With one last look, they walk away with the group of Gegno, many of whom are hitting one another or snorting loudly. Though some still remain cold and silent, the sight of enthusiasm from the rest is certainly something you're not used to.`
 				decline
 
 			label transport
 			action
 				set "gegno: bunk check dialog"
 			branch "not enough bunks"
-				"bunks" < 10
+				"passenger space" < 10
 
-			`	The larger Gegno quickly acknowledges you with a fixed look as you walk up to them. While the maintenance lead continues to direct other Gegno, the hauling lead pauses, looking to your direction, then to the job board lead. After an awkward silence, the two exchange a few words, occasionally gesturing in your direction. For a brief moment, the maintenance lead pauses to listen, but quickly returns to instructing others.`
+			`	The larger Gegno quickly acknowledges you with a fixed look as you walk up to them. While the maintenance lead continues to direct other Gegno, the hauling lead pauses, looking to your direction, then to the job board lead. After an awkward silence, the three exchange a few words, occasionally gesturing in your direction.`
 
 			action
 				set "gegno: transport redirect"
-			`	Several grunts and motions later, the job board lead addresses you. They lower their posture slightly, leering at you silently for a few seconds. They then raise back up, speak a few more words to the other two, and then step away from them. Pushing you slightly, they begin to escort you down the corridor you came from, back to the docking bay your ship is in. Handing you a smaller tablet, and on it is a marked system one jump from here. They barely give you time to respond as they begin heading to a ship of their own, though it looks much older and worn than most other Gegno ships you've seen.`
+			`	Several grunts and motions later, the job board lead readdresses you. They lower their posture slightly and leer at you silently for a few seconds. Once they rise again, they speak a few more words to the other two leads, who are barely listening now. The job lead begins to escort you back down to the docking bay your ship is in.`
+			`	Once you arrive, they hand you a smaller tablet, and on it is a marked system, one jump from this one. You are barely given time to respond as the Gegno lead begins heading to a ship of their own, though it looks much older and worn than most other Gegno ships you've seen.`
 				accept
 
 			label "not enough bunks"
@@ -358,7 +365,8 @@ mission "Gegno: A Major Miner Incident"
 
 			action
 				set "gegno: hauling redirect"
-			`	Several grunts and gestures later, the hauling lead addresses you as they tap several times on their tablet. They suddenly hand it to you, to the surprise of the other two. Before you get a chance to look at the display, they gesture quickly to the Gegno behind you that spoke up, who then assertively escorts you back down the halls to the docking bay your ship is at. Back at the docking bay, you're handed a smaller tablet device that has a system one jump from here marked. With one long glance, the Gegno begins heading towards a shuttle-like ship, preparing to depart with you.`
+			`	Several grunts and gestures later, the hauling lead addresses you as they tap several times on their tablet. They suddenly hand it to you, to the surprise of the other two. Before you get a chance to look at the display, they gesture quickly to the Gegno behind you that spoke up, who then assertively escorts you back down the halls to the docking bay your ship is at.`
+			`	Back at the docking bay, the Gegno begins heading towards a shuttle-like ship, preparing to depart with you. On the tablet you received, a destination is marked, two systems away. You'll have to attempt to communicate with the planet to allow you to land.`
 				accept
 
 			label "not enough cargo"
@@ -382,8 +390,9 @@ mission "Gegno: A Major Miner Incident"
 		to spawn
 			has "gegno: transport redirect"
 		government "Gegno"
-		personality timid
-		ship "Marl" "Bielruo Oou"
+		personality escort timid
+# Make this a Marl
+		ship "Dolomite" "Bielruo Oou"
 
 	npc save
 		to spawn
@@ -490,26 +499,27 @@ mission "Gegno Miner Incident - Hauling"
 		has "Gegno: A Major Miner Incident: offered"
 	on offer
 		conversation
-			`This world is a vast desert expanse, a majority of the surface covered in a deep layer of sands and sediments. Aside from distant mountainous rock formations, it almost appears as there is a lack of any civilization, but you start to notice long, spindling roads crossing from one horizon to another. The blocky Gegno ship, owned by the hauling lead that personally escorted you here, slowly moves into view from above and moves to escort you ahead.`
-			`	You are taken down to the level of the roads, which are much more massive than they first appeared from above. They're something like giant bridges, towering above the seas of sand. Occasionally inbetween the roads are small towers, likely checkpoints of sorts for those traveling the great plains. Up ahead, a small city on the floor of the desert comes into view, likely being your destination. However, as the Gegno leads you closer to it, you realize it's not something as simple as that. The whole structure is actually an enormous land-crawler, currently resting on its six gigantic treads.`
-			`	The crawler might as well be a city as it even has its own landing ports, one of which you touch down on. Other Gegno ships of various sizes are parked nearby, loading up on many heavy-looking cargo crates and materials. A group of workers then slowly roll several crates of supplies towards your own ship.`
+			`This world is a vast desert expanse, a majority of the surface covered by a deep layer of sands and sediments. Amongst the distant mountainous rock formations, appears to be a lack of any civilization, but you start to notice long, spindling roads appearing at and crossing from one horizon to another. The blocky Gegno ship, owned by the hauling lead that personally escorted you here, slowly moves into view from above and moves to escort you ahead.`
+			`	You are led to the roads, which are much more massive than they first appeared from above, presented as giant bridges towering above the great seas of sand. Occasionally, there are small towers, serving as checkpoints, or maybe security stops. Up ahead, a small city on the floor of the desert comes into view. However, as the Gegno leads you closer to it, you realize it's not something as simple as that. The whole structure is actually an enormous land-crawler, currently resting on six gigantic treads.`
+			`	The crawler might as well be a city, even having its own landing ports, one of which you touch down on. Other Gegno ships of various sizes are parked nearby, loading up on many heavy-looking cargo crates and materials. A group of workers then slowly roll several crates of supplies towards your own ship.`
 			choice
 				`	(Help the Gegno load your ship.)`
 					goto help
 				`	(Let the Gegno do the loading.)`
-			`	You watch as the Gegno continue to load your ship with supplies. Though it's not a huge load, they still move as efficient as they can, as though they are the many gears of one machine. You can tell that these Gegno work with much more pride and purpose than those from the station.`
+			`	You watch as the Gegno continue to load your ship with supplies, working as though they are the many gears and pulleys of a machine. These Gegno work with much more and purpose than those from the station, or at least with far more energy.`
 				goto loaded
 			label help
-			`	With your ship's sensors reading the environment outside as human friendly, you decide to head over to your cargo hold to see if you can help the Gegno. Some of them seem quite surprised as they get their first look of you, while a few others grunt and motions towards the task at hand. You try and signify your desire to assist in the process, but the Gegno seem to take pride in doing the work themselves their way.`
+			`	With your ship's sensors reading the environment outside as human friendly, you decide to head over to your cargo hold to see if you can help the Gegno. Some of them seem quite surprised as they get their first look of you, while a few others grunt and motion towards the task at hand. You try and signify your desire to assist in the process, but the Gegno seem to take pride in doing the work themselves their own way.`
 			
 			label loaded
-			`	Down on the next landing pad is the hauling lead, and they too are loading their older-looking ship with various supplies to take back to <destination>. Once both of your ships are full, the Gegno stand back and await your departure, huddling back together and watching with their many looks. It seems like a discussion begins among them, some slowly moving their arms around in several gestures, while others continue to look onward at your ship as you begin your return journey.`
+			`	Over on the next landing pad you see the hauling lead, also loading their older-looking ship with various supplies to take back to <destination>. The Gegno watch as you depart, huddled together and peering onward. Some engage in conversation, while others continue to look onward as you begin your return journey.`
 				launch
 	on complete
 		payment 70000
 		conversation
-			`A team of Gegno are already awaiting your arrival as you dock, quickly unloading the supplies. Other Gegno see to it that the supplies are routed down the various corridors to get to repairs almost immediately, which is a dedication you haven't previously experienced here on the station. A moment later, you see the hauling lead heading in your direction. They pull out their familiar tablet device, and after some fiddling with it, you soon find a sum of <payment> has been attributed to your account.`
-			`	Rather than directly head over to help the others, they give you a lighter punch on the back, and after a quick glance, begin their way down the halls. Unfortunately, any desire of yours to follow them or go to the more busy areas is denied, but it's clear that the Gegno are attentitive to the situation.`		
+			`A team of Gegno are already awaiting and quickly begin unloading the supplies. Some crates are already being rushed down the various corridors to get to repair crews at a pace you're unfamiliar with on the station. A moment later, you see the hauling lead heading in your direction. They pull out their familiar tablet device, and after some fiddling with it, you soon find a sum of <payment> has been attributed to your account.`
+			`	After a quick glance, they punch you on the shoulder, which almost knocks you over. You aren't sure why, but they already have started walking away. Any desire of yours to follow them or to try and assist other areas further is met with opposition.`
+			`	At the very least, the Gegno are attentive to your efforts thus far.`
 
 
 mission "Under the Nose II"
@@ -517,9 +527,9 @@ mission "Under the Nose II"
 	landing
 	source "Tschyss"
 	to offer
-		or	
-			has "Miner Incident - Hauling: done"
-			has "Miner Incident - Transport: done"
+		or
+			has "Gegno Miner Incident - Hauling: done"
+			has "Gegno Miner Incident - Transport: done"
 		not "Gegno Genocide Defense: offered"
 		not "yvx killed"
 	to complete
@@ -545,8 +555,8 @@ mission "Tschyss Recovery Jobs"
 		"reputation: Gegno" = 2
 		conversation
 			`There are much less Gegno loafing about than when you had first arrived at the station. A larger volume of ships are docking and leaving, either bringing others to help assist in repair efforts or big cargo hauls of supplies.`
-			`	You are making your way around the facility and browsing jobs when you notice that there are some pending job listings that will be available in the next day or so. These jobs, unlike the mining jobs you're used to taking, are in the form of requests for either transporting passengers or delivering cargo to Tschyss, likely to continue the recovery of the station. It seems some other Gegno are interested in the jobs as well.`
-			`	Once available, maybe these jobs will help not only finish the station's immediate repairs, but help get you more recognition from the Gegno.`
+			`	Arriving at the job board, you notice several new listings in the form of requests for either transporting passengers or delivering cargo to Tschyss, likely for the recovery of the station. It seems some other Gegno are interested in the jobs as well.`
+			`	These jobs could be a great way to help bring more life and work to the station while giving you an opportunity to continue building repore with the Gegno.`
 				decline
 
 
@@ -562,12 +572,13 @@ mission "Gegno: Ef Aourtdye"
 				has "gegno: bay redirect"
 
 			`You are no longer required to have express permission to land on this planet anymore, only having to go through a typical docking routine. However, rather than be lead toward a location in the deserts, you are directed to a mid-sized port facility engraved into one of the world's mountainous rock formations.`
-			`	You'll still have to figure out your own way around things considering the language barrier, but based on your recent experniences, the Gegno generally understand the language of hard work.`
+			`	You'll still have to figure out your own way around things considering the language barrier, but based on your recent experiences, the Gegno understand do understand one, shared amongst any species - the language of hard work.`
 				decline
 
 			label "first visit"
-			`This large desert world is home to seas of sand that extend for hundreds of thousands of miles. While it initially seems to lack an established civilization, some areas in the deserts are sprinkled with large manufacturing plants and spires, linked together by extensive highways that are held up by tall pillars rising from the sands below. The Gegno direct you to a decently-sized landing port engraved into one of the world's mountainous rock formations. As you dock in the port, you find that the same type of jobs on the station are handed out here as well, although the Gegno here seem far more motivated, or perhaps more serious, when it comes to applying for them. They seldomly give you attention, far more focused on whatever work they're occupied by.`
-			`	Based on your experiences up until now, the Gegno generally understand the language of hard work, which could be why they've given you permission to land here. Despite the language barrier. they understand the value of your labor.`
+			`This large desert world is home to seas of sand that extend for hundreds of thousands of miles. While it initially seems to lack an established civilization, some areas in the deserts are sprinkled with large manufacturing plants and spires, linked together by extensive highways that are held up by tall pillars rising from the sands below. The Gegno direct you to a decently-sized landing port engraved into one of the world's mountainous rock formations.`
+			`	As you dock in the port, you find that the same type of jobs on the station are handed out here as well, although the Gegno here seem far more motivated, or perhaps more serious, when it comes to performing them. They seldomly give you attention, far more focused on whatever work they're occupied by.`
+			`	Based on your experiences up until now, It may be hard to work with the language barrier. However, the Gegno do understand one language important to any species - the language of hard work, which could be why they've given you permission to land here.`
 				decline
 
 
@@ -681,9 +692,9 @@ mission "Gegno: Tschyss Recovers"
 		clear "gegno: tschyss repair timer"
 		event "gegno: tschyss recovery"
 		conversation
-			`The Gegno seem to finally be finishing repairs to the station, a few teams working on gathering the remaining debris now that the internal structure is relatively sound. While most other work groups are beginning to leave, there is still a noticable amount of Gegno now active in and around the station, with some new teams rekindling construction efforts in parts of the station that haven't been touched in presumably years. Although traffic seems to be steadily decreasing, what was once a desolate, nearly-abandoned project has been transformed into an active, lively starport.`
-			
-			`	Over by the job board, you notice one of the Gegno with a brown vest removing the emergent listings for the station, but before they leave the area, they slowly march over to you. As they do, you notice one of the teams of Gegno in the distance, waiting for their ship, are looking slightly in your direction. One of them pounds a fist into their own forearm as they look your way, and some of the others gesture to one another and murmur at deep tones. Once the vested Gegno approaches you, they hold their familiar tablet out in front of them, and a sum of 100,000 credits is then transferred to your account.`
+			`The Gegno seem to finally be finishing repairs to the station. A few teams are working on gathering the remaining debris now that the internal structure has been handled. While most other work groups are beginning to leave, there is still a noticable amount of Gegno active in and around the station, with some new teams rekindling construction efforts in parts of the station that haven't been touched in presumably years. What was once a desolate, nearly-abandoned project has been transformed into an active, lively starport.`
+
+			`	Over by the job board, you notice one of the Gegno with a brown vest removing the emergent listings for the station, but before they leave the area, they slowly march over to you. As they do, one of the teams of Gegno in the distance are glaring over at you. One of them pounds a fist into their own forearm as they look your way, and some of the others gesture to one another and murmur at deep tones. Once the vested Gegno approaches you, they hold a tablet out in front of them, and a sum of 100,000 credits is transferred to your account.`
 				to display
 					"gegno: recovery jobs" > 0
 
@@ -714,7 +725,7 @@ mission "Gegno: Visiting Vi"
 				`	(Keep away from the Vi and go elsewhere.)`
 					goto elsewhere
 				`	(Stay and see what this is about.)`
-			`	A Vi from the platoon shouts, stepping out from the ranks and continues to bellow to the Gegno as a whole. They continue to do so for over a minute, and then begin to address the civilian Gegno in the background. In occasional bursts, the Vi ranks chant replies to some of the words spoken by the announcer. Some civilians step forward rigidly, responding to the calls, but most of them try to ignore the Vi or outright leave the area.
+			`	A Vi from the platoon shouts, stepping out from the ranks and continues to bellow to the Gegno as a whole. They continue to do so for over a minute, and then begin to address the civilian Gegno in the background. In occasional bursts, the Vi ranks chant replies to some of the words spoken by the announcer. Some civilians step forward rigidly, responding to the calls, but most of them try to ignore the Vi or outright leave the area.`
 			`	The shouting continues back and forth, becoming more directed to individuals that react to the chants. Some even begin stomping their feet, the vibrations traveling throughout the architecture. In the background, several muted metallic sounds boom behind infrastructure as a large freight ship is visible beyond the nearby windows. The ground rocks beneath your feet as it docks, and the Gegno respond to the action with an even louder display of their tradtion.`
 
 			branch "provocative"
@@ -723,8 +734,8 @@ mission "Gegno: Visiting Vi"
 			choice
 				`	(Participate in the uproar.)`
 				`	(Avoid the group and stay out of their sight.)`
-					goto avoid
-			`	You stomp your feet and try shouting a few times, but your actions are easily muffled by the much louder Gegno. Some of the civilians in the background give you a few glances, but the Vi themselves outright ignore you. To be heard more, you step forward, approaching their ranks, and finally, one of them looks in your direction. One by one, they exchange clances, until the uproar suddenly comes to a halt.
+					goto elsewhere
+			`	You stomp your feet and try shouting a few times, but your actions are easily muffled by the much louder Gegno. Some of the civilians in the background give you a few glances, but the Vi themselves outright ignore you. To be heard more, you step forward, approaching their ranks, and finally, one of them looks in your direction. One by one, they exchange clances, until the uproar suddenly comes to a halt.`
 			`	Now approaching you is the platoon leader. Behind them, the Vi formation pivots with the overlapping stomps of their feet, rotating until both lines fan outward towards you. The lead Gegno towers almost directly above you, dwarfing your form in their shadow. They're more bulky than almost any Gegno you've seen on the station. One of their horns is chipped at the end, and a few rings in their facial hair cling together while they bend down and glare at you silently.`
 			`	If they wanted to, they could easily knock you onto the ground with little effort at all.`
 			choice
@@ -733,10 +744,11 @@ mission "Gegno: Visiting Vi"
 					goto chicken
 			`	The Gegno's face contorts, a gust of air blowing from their nostrils as they quietly analyze your stance. A low rumble emits from their throat, and they roar, swinging their left arm. You abruptly fall on your rear, and the Gegno is holding both their arms in front of them, clenchted fists facing the platoon now. It feels like they punched you in the gut, but only their forearm impacted your torso, as if they just swatted at you.`
 			`	While you take a moment to get back on your feet, the Vi is still leaning down at you, although this time they are stretching one of their arms sideways across their chest. Other Vi in their formation begin shouting over one another, stomping their feet once more or throwing fists out in strange manners.`
+			choice
 				`	(Fight back.)`
 				`	(See if you can leave.)`
 					goto escape
-			`	You throw a fist at the Vi as hard as you can, hitting them squarely on the side of their arm. Unfortunately, they barely move at all, and the recoil from the hit sinks in, as if you just punched a rock. A few loose pieces of metal on the Gegno's armor rock back and forth when they turn to the others, announcing something loudly to them. "Tiehh ys estp!"
+			`	You throw a fist at the Vi as hard as you can, hitting them squarely on the side of their arm. Unfortunately, they barely move at all, and the recoil from the hit sinks in, as if you just punched a rock. A few loose pieces of metal on the Gegno's armor rock back and forth when they turn to the others, announcing something loudly to them. "Tiehh ys estp!"`
 			`	However, before either of you can make another move, a station administrator team hastily approaches the group of Vi. While you were tunneling on the Gegno before you, you didn't notice that the crew of the freighter that docked earlier are trying to unload cargo supplies in the background. They appear to be notably upset about the disruptions.`
 				goto end
 
@@ -813,10 +825,11 @@ mission "Gegno: Visiting Vi"
 				`	(Leave.)`
 					goto escape
 				`	(Pull out your pistol.)`
-			pistol
-				`	Knowing that the Vi have reacted to aggression before, you arm yourself with your pistol, hoping that will get their attention. The moment your weapon meets their eyes, the Gegno lower their spear-like weapons to you, poised with intent. In the background, a large freigher becomes visible beyond the nearby windows, and the ground beneath your feet rocks as it docks with the station. Once the vibrations settle, you notice it has gotten eerily quiet.`
-				`	The platoon leader is now standing aside the five Gegno, mumbling something under their breath. They give an order to the rest of the Vi with a simple grunt, and they form several ranks behind one another. There's a glint in the leader's eyes that almost says, "Try me", but of course there's no way of knowing anything from an alien expression.`
-					goto "cut short"
+				
+			label provoke
+			`	Knowing that the Vi have reacted to aggression before, you arm yourself with your pistol, hoping that will get their attention. The moment your weapon meets their eyes, the Gegno lower their spear-like weapons to you, poised with intent. In the background, a large freigher becomes visible beyond the nearby windows, and the ground beneath your feet rocks as it docks with the station. Once the vibrations settle, you notice it has gotten eerily quiet.`
+			`	The platoon leader is now standing aside the five Gegno, mumbling something under their breath. They give an order to the rest of the Vi with a simple grunt, and they form several ranks behind one another. There's a glint in the leader's eyes that almost says, "Try me", but of course there's no way of knowing anything from an alien expression.`
+				goto "cut short"
 
 
 mission "Gegno: Visiting Scin"
@@ -841,7 +854,7 @@ mission "Gegno: Visiting Scin"
 			branch "gestures"
 				has "scin: gestures"
 			branch "imagery"
-				has "scin: imagery
+				has "scin: imagery"
 
 			label gestures
 
@@ -942,7 +955,7 @@ mission "Gegno: Visiting Scin"
 				`	(Approach them anyways.)`
 
 			branch "provocative"
-				has "scin: provocative
+				has "scin: provocative"
 
 			`	Of the two Scin, the shorter one turns to you and stares at you momentarily. Almost as if they're mimicing them, Gegno amongst the crowd also stare, although many immediately begin to walk away in disinterest. "Iyss gininti, eyum!" the Scin shouts, and they step forward from the group. Behind them, several more Scin in dark, angular armor slowly slide out from the group. While they make no quick movements, the sickle-like blades they're armed with are not the exactly the most welcoming of sights.`
 			choice
@@ -1068,7 +1081,7 @@ mission "Gegno of Ngozia"
 	on enter
 	on enter
 		conversation
-			`For the first day, the four Gegno stayed in their designated quarters, but are now doing anything but that. The leader is walking around your ship making strange poses as they look around. Following them is the murmurer, occasionally pausing and changing mantras. The remaining two constantly pick up and inspect different items before placing them back down in a random place.
+			`For the first day, the four Gegno stayed in their designated quarters, but are now doing anything but that. The leader is walking around your ship making strange poses as they look around. Following them is the murmurer, occasionally pausing and changing mantras. The remaining two constantly pick up and inspect different items before placing them back down in a random place.`
 			`	You try to get them to settle down, but your attempts are futile. Hopefully they don't break anything, if they haven't already.`
 	on complete
 		conversation
@@ -1078,14 +1091,19 @@ mission "Gegno of Ngozia"
 				flee
 
 
-# Maintenance Series
+
+
+
+
+###### MAINTENANCE SERIES - UNFINISHED ######
 
 mission "Gegno Assistance - Maintenance"
 	name "Assist the maintenance Gegno"
 	landing
 	description "The maintenance coordinator Gegno from Tschyss wishes to be taken to a specified moon."
 	source "Ef Aourtdye"
-	complete at "Iemn Eitch"
+	complete at
+		planet "Iemn Eitch"
 	passengers 1
 	clearance
 	to offer
@@ -1176,8 +1194,9 @@ mission "Gegno Assistance - Maintenance"
 		government "Gegno"
 		system "Heutesl"
 		personality entering staying
+# Come up with a name.
 		fleet
-			names "gegno"
+			names "gegno vi"
 			variant
 				"Phyllite"
 
@@ -1244,7 +1263,7 @@ mission "Gegno Assistance - Maintenance II"
 			branch "helped before"
 				has "gegno: helped on iemn eitch"
 			
-			`It's another day of busy work for the Gegno on their massive space station. A good portion of docking bays are occupied by hauling crew moving supplies back and forth. Some others are set aside for ship maintenance and repairs - including the one your ship is currently parked in. Amongst the Gegno crew in your hangar is a group of three other Gegno.`
+			`It's another day of busy work for the Gegno on their massive space station. A good portion of docking bays are occupied by hauling crew moving supplies back and forth. Some others are set aside for ship maintenance and repairs - including the one your ship is currently parked in. Amongst the Gegno crew in your hangar, there is a group of three other Gegno.`
 			`	One of them spots you, leaving the other two behind as they approach you. At first, they speak in their own language, but interrupt themselves after eyeing you once more. After a moment, they retrieve a tablet, and shown on it is a request to <destination> - the Gegno's lunar shipyard. You were accompanied by Tschyss's maintenance lead the first time you visited, but it's uncertain whether or not you'll readily have landing access again, especailly without hailing first. Several Gegno seemed uneasy about your presence there to begin with.`
 			choice
 				`	(Agree to take them.)`
@@ -1252,35 +1271,41 @@ mission "Gegno Assistance - Maintenance II"
 					decline
 			`	The moment the Gegno understand you've acccepted their request, they waste no time in locating and marching over to your ship.`
 				accept
+			
+			label "helped before"
+			`	Test.`
+				accept
 
 	on complete
 		payment 
 
-mission "Gegno Assistance - Maintenance III"
-	name
-	landing
-	description
-	source
-	destination
-	to offer
-		has "Gegno Assistance - Maintenance II: done"
-	on offer
-		conversation
-			`The time it took for you to be given landing access seems to be more than just hesitance. As you make your way toward your landing area, you see dozens upon dozens of ships already docked, much more than last you visited, with several still well on their way. Most seem to be some type of container transport, carrying what appear to be large fuel tanks. It takes some cautious maneuvering, but you eventually make it to your pad through the traffic.`
 
-			`	The three Gegno quickly depart your ship as you land, leaving you with a small payment. Another group quickly rushes over to perform any repairs or services otherwise, loudly shouting at one another while they do their work. Once they're finished, several of them being gesturing - some to the sky, some to the side, and you gather that they want you to leave as soon as possible.`
-
-			`	Just before you lift off, there is a commotion amongst the Gegno on your landing pad. A third group approaches, hauling a few cargo containers, and directing them looks to be Tschyss's maintenance lead. You aren't exactly knowledgeable of the inner workings of Gegno industry, and as far as you are aware, you have not been requested to help with any cargo.`
-			
-			choice
-				`	(Wait things out and see if you're required for the cargo transport.)`
-				`	(Depart now to avoid possibly delaying their operations.)`
-				
-				
-			
+#mission "Gegno Assistance - Maintenance III"
+#	name
+#	landing
+#	description
+#	source
+#	destination
+#	to offer
+#		has "Gegno Assistance - Maintenance II: done"
+#	on offer
+#		conversation
+#			`The time it took for you to be given landing access seemed to be cause by more than just hesitance. While you make your way toward your landing area, you see dozens upon dozens of ships already docked, much more than last you visited, with several still well on their way. Many seem to be some type of container transport, carrying what appear to be large fuel tanks. It takes some cautious maneuvering, but you eventually make it to your pad through the traffic.`
+#
+#			`	The three Gegno quickly depart your ship as you land, leaving you with a small payment. Another group quickly rushes over to perform any repairs or services otherwise, loudly shouting at one another while they do their work. Once they're finished, several of them being gesturing - some to the sky, some to the side, and you gather that they want you to leave as soon as possible.`
+#
+#			`	Just before you lift off, there is a commotion amongst the Gegno on your landing pad. A third group approaches, hauling a few cargo containers, and directing them looks to be Tschyss's maintenance lead. You aren't exactly knowledgeable of the inner workings of Gegno industry, and as far as you are aware, you have not been requested to help with any cargo.`
+#			
+#			choice
+#				`	(Wait things out and see if you're required for the cargo transport.)`
+#				`	(Depart now to avoid possibly delaying their operations.)`
 
 
-# Hauling Series
+
+
+
+
+###### HAULING SERIES ######
 
 mission "Gegno Assistance - Hauling"
 	name `Mining order for the Gegno`
@@ -1449,12 +1474,15 @@ mission "Gegno Assistance - Hauling IV 1A"
 				`	(Yes.)`
 				`	(Not this time.)`
 					decline
+
 			`	Despite the size of the station, you recognize the administrator from somewhere before. They are holding on to a bundle of work orders, similar to the one you were given previously, while speaking to a pair of Gegno. They hold one out for one of the two to take, although unlike what you would expect, both of the Gegno reach out pull on it at the same time. Instead of one getting the slate, the lower half splits off into two pieces between them.`
 			`	When you approach, one of the two stares for a uncomfortably long period at you. It seems to put the administrator in thought, until they finally turn to you, holding the what's left of the slate, with, with a third piece jutting off to the side. On it reads a cargo amount adding up to 45 tons. Thankfully, they practice the same clarification the hauling coordinator does with you and guides you to a star map. However, the location they reveal is not that of a civilian planet, but a planet deep in Gegno Vi territory. You aren't even sure what the Vi currently think of you, let alone if they will let you land.`
 			choice
 				`	(Accept the job anyways.)`
 				`	(Decline.)`
-					goto decline
+					decline
+#					goto decline
+
 			`	When you reach out to take the last remaning fragment, the Gegno that stared at you turns theirs back in and marches off without looking back. Maybe dealing with both the Vi and you at the same time was too much to ask of them. The other Gegno, in comparison, steps forward and takes the second job on top of their first; to them, work is work.`
 
 			branch "enough cargo"
@@ -1551,7 +1579,7 @@ mission "Gegno Assistance - Hauling IV 2A"
 	clearance
 	outfitter
 	source "Tschyss"
-	destination "Vi World"
+	destination "Siedi"
 	cargo "reserved cargo space" 180
 	to offer
 		has "Gegno Assistance - Hauling IIIB: done"
@@ -1571,7 +1599,9 @@ mission "Gegno Assistance - Hauling IV 2A"
 			choice
 				`	(Accept the job despite the risks.)`
 				`	(Decline.)`
-					goto decline
+					decline
+#					goto decline
+
 			`	When you reach out to take the last remaning fragment, the Gegno that stared at you turns theirs back in and marches off without looking back. Maybe dealing with both the Vi and you at the same time was too much to ask of them. The other Gegno, in comparison, steps forward and takes the second job on top of their first; to them, work is work.`
 			`	Strangely, the administrator hands you the top half of the slate as well, which also reads a number - 135, bringing your total cargo space requirement up to 180 tons - quite a large cargo load to be expecting of you to haul. Hopefully the Vi feel safe enough loading that much onto your ship - assuming they do let you land.`
 				accept
@@ -1597,11 +1627,14 @@ mission "Gegno Assistance - Hauling IV 2B"
 		event "gegno: major miner event"
 		conversation
 			`The authorities on <source> allow you to land without any issues. In fact, your whole landing sequence doesn't go any different than it would on Tschyss, up until the moment you leave your ship. Outside, there are several armed Vi soldiers pacing around the landing area, all of them the larger, hulking form of Gegno you've seen before. They continue to survey the site, although none are approaching to do any sort of unloading.`
-
 			`	A minute or two goes by, and the freight ship from before descends from above, landing next to you. It's only when their engines shut down that another, more mixed group of Gegno approaches, rolling heavy-looking cargo trailers towards both ships. However, the equipment the Vi load onto your ship only adds up to 45 tons - certainly not including the 135 tons you assume you were given the second time.`
+			choice
 				`	(Get the Vi's attention and see if they can clarify the matter.)`
 				`	(Walk over to the other Gegno's ship and see if you can ask them instead.)`
+					goto captain
 			`	When you try to approach the Vi, several soldiers march closer to you, and begin growling at you or shouting words in their own language in a much more extravagant manner than any Gegno on the station did. You wonder if you accidentally started something; the last thing you would want to do is upset the Vi on your first visit to one of their worlds.`
+
+			label captain
 			`	The captain of the other Gegno ship walks over to you and gestures that you return to your ship. They don't seem terribly enthused with either you or the Vi, putting more emphasis on the ships and cargo instead. You notice that they're also not having a large amount of cargo loaded. Their cargo volume, and their presence here, starts to make it clear. The 135 tons must not have been an extra job - it's the whole job. The work slate split the job into portions, in which you took 45 tons of it, and the other Gegno took the rest.`
 			choice
 				`	(Stay a moment to look at the Vi's world.)`
@@ -1661,7 +1694,11 @@ mission "Gegno Assistance - Hauling IV C"
 # mission "Gegno Hauling Prologue"
 
 
-# Transport Series
+
+
+
+
+###### TRANSPORT SERIES ######
 
 mission "Gegno Assistance - Transport"
 	name `Visit <destination>`
@@ -1701,23 +1738,37 @@ mission "Gegno Assistance - Transport II"
 	to complete
 		or
 			has "gegno: littered byigii"
-			has "gegno: littered esstch"
-			has "gegno: littered ghneoe"
-			has "gegno: littered dlia jzaur"
-			has "gegno: littered cyife"
-			has "gegno: littered wye tzeou"
-			has "gegno: littered var oti"
-			has "gegno: littered vigales"
-			has "gegno: littered mnai"
-			has "gegno: littered eeu mnai"
-			has "gegno: littered yiia iyr"
-			has "gegno: littered veiuye"
-			has "gegno: littered uye mpi"
+#			has "gegno: littered esstch"
+#			has "gegno: littered ghneoe"
+#			has "gegno: littered dlia jzaur"
+#			has "gegno: littered cyife"
+#			has "gegno: littered wye tzeou"
+#			has "gegno: littered var oti"
+#			has "gegno: littered vigales"
+#			has "gegno: littered mnai"
+#			has "gegno: littered eeu mnai"
+#			has "gegno: littered yiia iyr"
+#			has "gegno: littered veiuye"
+#			has "gegno: littered uye mpi"
 	on offer
+		outfit "Junk Materials" 31
 		conversation
 			`As soon as you arrive on <origin>, a crew of Gegno are waiting for you with several containers and piles of cargo. At least, it looks like cargo, but in reality, most of it appears to be junk - scrap metals, broken parts, containers of unknown contents. The Gegno brazenly loading the materials in the ship's cargo, doing so more efficiently than you'd expect those back on the station would. Before you know it, they are gone as quickly as they came, and not a single one remains to even tell you where to take the cargo, leaving an unspoken expectation of you. Maybe this is why the Gegno was having a hard time looking for someone for the job.`
 			`	You certainly aren't going to keep your cargo hold full of what appears to be junk, and the Gegno haven't bothered to tell you where it's supposed to go. It looks like you'll have to improvise.`
 				accept
+	on complete
+		outfit "Junk Materials" -31
+
+outfit "Junk Materials"
+	plural "Junk Materials"
+	category "Unique"
+	cost -10000
+#	thumbnail "outfit/junk"
+	"mass" 31
+	"cargo space" 31
+#	"unremovable"
+	description "Literally a pile of junk."
+
 
 mission "Gegno Cargo Dump - Byigii"
 	landing
@@ -1732,272 +1783,10 @@ mission "Gegno Cargo Dump - Byigii"
 				`	(Not here.)`
 					defer
 			action
-				cargo "junk materials" -31
 				set "gegno: littered byigii"
 			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
 				decline
 
-mission "Gegno Cargo Dump - Esstch"
-	landing
-	source "Esstch"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			branch "bystander"
-				has "gegno: approached bystander"
-
-			`This planet seems to be uninhabited, and has many old satellites or other ancient scientific devices littered about the surface. Do you dump the cargo here?`
-				goto choice
-
-			label bystander
-			`This planet seems to be uninhabited, and has many old satellites or other ancient scientific devices littered about the surface. You recall the Gegno you saw here, fiddling with some of the equipment, so the scrap here might mean something to them. Do you dump the cargo here?`		
-
-			label choice
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered esstch"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Ghneoe"
-	landing
-	source "Ghneoe"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`There is currently a conflict between the Vi and Scin in the system, however, there are no signs of battle or colonization on this planet. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered ghneoe"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Dlia Jzaur"
-	landing
-	source "Dlia Jzaur"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			branch "return"
-				has "Gegno Cargo Dump - Dlia Jzaur: deferred"
-
-			`This planet is currently uninhabited, though there are signs that the Gegno have attempted to colonize it in the past. Suddenly, you notice a Gegno Vi ship descending from above, followed by two other smaller craft. You may be working for the Gegno, but your relationship with the Vi faction is a separate matter. You could try and dump the cargo while still in flight and leave before they notice you, or you could leave now to avoid taking any chances.`
-			choice
-				`	(Quickly dump the cargo and leave.)`
-				`	(Leave now.)`
-					decline
-			action
-				cargo "junk materials" -31
-				set "gegno: littered dlia jzaur"
-			`	Opening your cargo hatch mid-flight, the cargo tumbles down to the planet below. Without taking a moment to watch it fall, you leave the planet, hoping the Vi didn't notice, or if they did, that they don't care.`
-			`	Your cargo bay now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-			label "return"
-			`You previously visited this planet with the junk cargo you're carrying, but decided to leave as there were several Vi ships in the vicinity. As far as you can tell, they are no longer here, and there's no lasting presence of them, but the Vi could return to this world again soon. Do you dump the cargo here while they aren't around?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered dlia jzaur"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries, watching out for any Vi ships or presence on land. By the time you're done, you are still alone, and it doesn't look like anyone is coming anytime soon.`
-			`	Considering you weren't given a return location, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Cyife"
-	landing
-	source "Cyife"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			branch "scin"
-				has "Scin on Cyife: declined"
-
-			`The Gegno primarily live on hotter planets, and this cold, distant moon doesn't seem like a world they would have interest in. Do you dump the cargo here?`
-				goto choice
-			
-			label scin
-			`The Gegno primarily live on hotter planets, and this cold, distant moon doesn't seem like a world they would have interest in. Despite this, you have seen the Scin briefly visit this world before for some reason. Do you dump the cargo here?`
-			
-			label choice
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered cyife"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Wye Tzeou"
-	landing
-	source "Wye Tzeou"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`This planet is rather far from the Gegno and shows no signs of life. It's possible the Gegno won't visit this world for some time. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered wye tzeou"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Var Oti"
-	landing
-	source "Var Oti"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`You know this desert planet all too well, and it is teeming with dangerous creatures. At the very least the Vi have visited it before to apparently hunt said creatures, though there is no permanent residence as far as you know. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered var oti"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Vigales"
-	landing
-	source "Vigales"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			branch "vi"
-				has "Passive-Aggressive Observations: declined"
-
-			`This desert world is not inhabited by the Gegno. What it is inhabited by, however, are various species of large, subterranean reptiles. The creatures are more active underground and during night cycles, not often breaching the surface. Do you dump the cargo here?`
-				goto choice
-			
-			label vi
-			`This desert world is not inhabited by the Gegno, but you have seen the Vi training on it previously. Indigenous creature such as large, subterranean reptiles live under the surface, not often breaching the surface. Do you dump the cargo here?`
-			
-			label choice
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered vigales"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Eeu Mnai"
-	landing
-	source "Eeu Mnai"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`This moon is far from Gegno space. While it has rocky and rugged terrain similar to the worlds they inhabit, it also has overall low temperatures and long, winter seasons. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered eeu mnai"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Yiia Iyr"
-	landing
-	source "Yiia Iyr"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`This dry world is where you interacted with the Scin. The presence they had while here wasn't necessarily small, but it didn't appear to be a colonization effort. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered yiia iyr"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Veiuye"
-	landing
-	source "Veiuye"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`This hollow moon is characterized by freezing temperatures and sheets of ice - not something ideal for the Gegno to live on. Any readings of life are shown deep below the surface. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered veiuye"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-mission "Gegno Cargo Dump - Uye Mpi"
-	landing
-	source "Uye Mpi"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`This desert world, unlike others in nearby systems, has beautiful natural landscapes inhabited by tame wildlife. The ongoing war between the Gegno factions has barely touched its surface. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer		
-
-			action
-				cargo "junk materials" -31
-				set "gegno: littered uye mpi"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
-
-# Edit in an encounter with the Mauv?
-mission "Gegno Cargo Dump - Mnai"
-	landing
-	source "Mnai"
-	to offer
-		has "Gegno Assistance - Transport II: active"
-	on offer
-		conversation
-			`One of the furthest planets from the Gegno in their home region, this planet has an ecosystem more appropriate for human standards than for the Gegno, who may not visit it for a long while. Do you dump the cargo here?`
-			choice
-				`	(Dump the cargo here.)`
-				`	(Not here.)`
-					defer
-			action
-				cargo "junk materials" -31
-				set "gegno: littered mnai"
-			`	You land on the planet and unload your cargo bay, which now smells harshly of metallics, dirt, and unpleasantries. Considering you weren't given a return location either, it doesn't seem like you're getting paid for this work. Hopefully the Gegno appreciate it.`
-				decline
 
 
 mission "Gegno Assistance - Transport III A"
@@ -2036,7 +1825,7 @@ mission "Gegno Assistance - Transport III A"
 				`	(Decline the job after all.)`
 					decline
 			
-			`	It has now been a full hour of you waiting, and not a single new Gegno has entered your hangar. The one that followed you here finally boarded your ship several minutes ago, so you can at least assume you are taking them.
+			`	It has now been a full hour of you waiting, and not a single new Gegno has entered your hangar. The one that followed you here finally boarded your ship several minutes ago, so you can at least assume you are taking them.`
 			`	Not only are you unsure about the rest of the nine, but also you have to worry about visting a Gegno Scin world. Hopefully they are able to understand any complications - assuming you are cleared to land in the first place.`
 				accept
 
@@ -2099,7 +1888,7 @@ mission "Gegno Assistance - Transport III B"
 		fleet "Scin Warfleet" 2
 
 	on complete
-		payment xxx
+		payment 
 
 mission "Gegno Assistance - Transport III C"
 	landing
@@ -2117,357 +1906,3 @@ mission "Gegno Assistance - Transport III C"
 # Either decide on making random jobs or specific jobs for further hauling to faction planets. Eventually, after doing some amount, this will lead to the plot twist.
 mission "Gegno Transport Prologue"
 
-
-
-
-
-
-# Lore Missions - Station kid, Civ child in Ef spaceport, Vi "card game", Scin "experiments" with young animals?
-
-# Gegno Mining Event - War is paused, civilians begin mining all areas, mining escort jobs become common
-
-# Help one of two "translation" characters - Vi warrior Yvx to places to fight beasts (Var Oti, somewhere in Scin space, etc..) and Scin researcher (come up with something)
-
-# Voort "mating event" mission that displays them in a way that triggers a Rulei reaction in your mind. Very small hint off Rulei stuff starting. (Doable even if you're negative/unable to get involved with Vi)
-
-# Plot twist - Anarchistic faction attacks, player is blamed and shunned from Gegno space
-
-# Human ties - Player meets human researcher to attempt to learn language, learns it's like Pig Latin
-
-# Revisit - Player revists Gegno space, bringing language books for Gegno, so Gegno can [minimally] learn their langauge after a few months (event that kicks off Comprehension)
-
-# Player can optionally visit Mauv (Anarchists) and see what's going on but doesn't really understand anything
-
-# End of Scrutinization; Comprehension will be the Gegno able to speak the player and a ton of lore dumps, as well as chances to revisit subfactions like the Gnosia and Anarchists and learn more. War will start back up shortly into it. Will also lead into "precursors" tie-in and kick the Rulei lore off fully, leading into hallucinations, etc.. The chapter after that, Consignment?, will be about starting with the factions.
-
-
-
-# Missions for a rep reset AFTER HAVING BEEN OFFERED VISITING MISSIONS. Edit so it only focuses on negative rep.
-
-mission "Direction to Renumeration"
-	name `Administrative staff to <destination>`
-	description `Transport three important Gegno to <destination>.`
-	landing
-	substitutions
-		"<coordinator>" "coordinator"
-		"<coordinator>" "maintenance coordinator"
-			has "gegno: bay redirect"
-		"<coordinator>" "head of hauling operations"
-			has "gegno: hauling redirect"
-		"<coordinator>" "job board administrator"
-			has "gegno: transport redirect"
-	source "Ef Aourtdye"
-	destination "Tschyss"
-	bunks 3
-	to offer
-		"reputation: Gegno Vi" >= 0
-		"reputation: Gegno Scin" >= 0
-		has "Gegno: Visting Scin: offered"
-		has "Gegno: Visting Vi: offered
-	on offer
-		fail "Gegno Renumeration Preparation"
-		conversation
-			
-			branch "return"
-				has "Direction to Renumeration: deferred"
-
-			`On your landing approach, you see a large number of Gegno vessels parked around the spaceport below. A majority of them are mining ships and cargo haulers, but grouped together nearby is another class of ship you don't recognize. Despite the gathering, there seems to be little to no crew activity around any of the ships, apart from routine check-ups. Thankfully, there are still plenty of landing areas for regular business.`
-			`	As you leave your ship and make your way to the general hub of the facility, you spot one of the Gegno presumably in charge. Their sudden movement in your direction makes it clear they have business with you.`
-			choice
-				`	(Approach them.)`
-				`	(Let them come to you.)`
-				`	(Avoid them.)
-					goto defer
-			
-			label hub
-			`	 The Gegno, in the same vested uniform you've seen common with staff on their space station, meets up with you and escorts you deeper into the spaceport, leading you to another hub. Though, this one is less modernized, and more of a hodge-podge of exposed architecture. A wide, open area is decorated with tubing and electronics, and large, scattered tables sit below many metallic pillars that hang down from higher up like stalactites. A small platform acts like a ceiling just wide enough to encompass where the crew are stationed.`
-
-			branch "interacted with both"
-				not "vi: avoided visit"
-				not "scin: avoided visit"
-
-			branch "interacted with vi"
-				not "vi: avoided visit"
-				has "scin: avoided visit"
-			
-			branch "interacted with scin"
-				not "scin: avoided visit"
-				has "vi: avoided visit"
-
-			`	You sit in silence for several minutes until another, more familiar Gegno approaches. Followed by two others, the <coordinator> from Tschyss quickly storms over to you, already geared up for departure. They waste no time to direct you to the station's location on a system map and begin heading towards the docking bay your ship is parked in, along with their entourage.`
-			`	Their demeanor, and all this involvement with higher-ranking Gegno, is enough to tell you that something important must be happening on Tschyss, and that you should take them there as soon as possible.`
-				accept
-
-			label "interacted with vi"
-			`	You sit in silence for several minutes until the rustling of armor begins to grow from one of the corridors. Two Gegno enter sight, escorting one you have not seen in some time - the very first Vi warrior you met in Gegno space. Still adorning the red band around their left arm, they don't appear to be happy to see you again, but are quick to direct you to a star map on a display nearby, noting Tschyss's location.`
-			`	The reunion is cut short as they take a page from the past and thunder off towards the docking bay your ship is parked in, along with their escorts. Something important must be happening on Tschyss, and you seem to be part of it.`
-				accept
-			
-			label "interacted with scin"
-			`	You sit in silence for several minutes until the rustling of fabric begins to grow from one of the corridors. However, in contrast to what you heard, five heavily-geared Scin appear, barely making a sound. It's only after they step aside that you see the very first Scin you met, in the same orange garments they wore then. They look around the room, eagerly directing you to the first star map they see on a display, noting Tschyss's location.`
-			`	The reunion is cut short when three of the Scin soldiers flank you, ushering you off with the remaining three towards the docking bay your ship is parked at. Something important must be happening on Tschyss, and you seem to be part of it.`
-				accept
-
-			label "interacted with both"
-			`	You sit in silence for several minutes. The other Gegno working the desk seem displeased when the growing sound of a large group of Gegno approaching can be heard. You're surprised to see seven armed civilian Gegno enter the area, followed by two others. Unlike the civilians, however, you are quite familiar with the other two. Standing before you is not only the very first Scin you met, wearing the same orange robes, but also the very first Vi you encountered, still adorning the red band on their left arm.`
-			`	The admininstrative Gegno that lead you here now hands you a tablet, displaying the location of Tschyss. They hurry you onward towards the Scin and Vi, and before you can have a proper reunion, they direct the three of you towards the docking bay your ship is parked in, following close behind.`
-			`	Something important must be happening, or will be happening, on Tschyss - and it's involving you.`
-				accept
-
-			label defer
-			`	The Gegno stalks you as you move elsewhere, keeping their eye on you for some time, until they turn to another few Gegno in charge of a nearby desk. While you're not unfamiliar with it now, seeing one of them so intently focused on you still feels at odds with the your many previous experiences.`
-				defer
-
-			label return
-			`	The administrative Gegno from before is here, staring at you with the same intent as they did before. Do you want to see what they want?`
-			choice
-				`	(Approach them and see what they want.)`
-					goto hub
-				`	(Continue to avoid them.)`
-					defer
-
-	npc
-		government "Gegno Vi (Neutral)"
-		personality staying
-		system "Oosuoro"
-		fleet
-			names "gegno vi"
-			variant
-				"Schist"
-				"Eclogite"
-	npc
-		government "Gegno Scin (Neutral)"
-		personality staying
-		system "Oosuoro"
-		fleet
-			names "gegno scin"
-			variant
-				"Felsic"
-				"Tridymite"
-
-
-mission "Direction to Renumeration B"
-	invisible
-	landing
-	source "Tschyss"
-	to complete
-		never
-	to offer
-		and
-			or
-				"reputation: Gegno Vi" < 0
-				"reputation: Gegno Scin" < 0
-			"Gegno: Visiting Vi: offered"
-			"Gegno: Visiting Scin: offered"
-		not
-			or
-				"reputation: Gegno Vi" <= -100
-				"reputation: Gegno Scin" <= -50
-	npc
-		to despawn
-			and
-				has "vi: avoided visit"
-				"reputation: Gegno Vi" >= 0
-		government "Gegno Vi (Neutral)"
-		personality staying
-		system "Oosuoro"
-		fleet
-			names "gegno vi"
-			variant
-				"Schist"
-				"Eclogite"
-	npc
-		to despawn
-			and
-				has "scin: avoided visit"
-				"reputation: Gegno Scin" >= 0
-		government "Gegno Scin (Neutral)"
-		personality staying
-		system "Oosuoro"
-		fleet
-			names "gegno scin"
-			variant
-				"Felsic"
-				"Tridymite"
-
-
-mission "Renumeration"
-	invisible
-	landing
-	substitutions
-		"<coordinator>" "coordinator"
-		"<coordinator>" "maintenance coordinator"
-			has "gegno: bay redirect"
-		"<coordinator>" "head of hauling operations"
-			has "gegno: hauling redirect"
-		"<coordinator>" "job board administrator"
-			has "gegno: transport redirect"
-	source "Tschyss"
-	to offer
-		or
-			"Direction to Renumeration: offered"
-			"Direction to Renumeration B: offered"
-	on offer
-		fail "Direction to Renumeration B"
-		conversation
-
-# Do these later; they have an entirely different start and are to be checked first in the mission for the negative rep
-
-			branch "negative rep both"
-					"reputation: Gegno Vi" < 0
-					"reputation: Gegno Scin" < 0
-					
-			branch "negative rep vi"
-				"reputation: Gegno Scin" >= 0
-				"reputation: Gegno Vi" < 0
-
-			branch "negative rep scin"
-				"reputation: Gegno Scin" < 0
-				"reputation: Gegno Vi" >= 0
-
-
-
-
-
-
-
-			branch "interacted with both"
-				not "vi: avoided visit"
-				not "scin: avoided visit"
-
-			branch "interacted with vi"
-				not "vi: avoided visit"
-				has "scin: avoided visit"
-
-			branch "interacted with scin"
-				not "scin: avoided visit"
-				has "vi: avoided visit"		
-
-			`Without hesitation, the <coordinator> leads you and their entourage down to the station's central hub, where there is quite the crowd awaiting you. A gathering of Gegno Vi on the right side of the facility stand firmly in ranks, and on the left side of the facility are many Gegno Scin, some spread out, and others grouped together. To experience the presence of both Gegno factions on the station at once is already notable in of itself, but it doesn't end there.`
-			`	Stepping out from the Vi's side is a Gegno you haven't seen since your visit to their homeworld - the very first Vi you met on a desert planet, still adorning the red band on their left arm. One of the maintenance coordinator's escorts meets them halfway between you and the soldiers, exchanging words while some of the Vi soldiers growl or grunt in what might be protest.`
-
-			`To meet the other escort, several of the Scin step aside and reveal another Gegno you've met before - the Scin wearing orange robes. Unlike the Vi, the remaining Scin look onward silently as the two have a small, slightly more energetic discussion.`
-				to display
-					or
-						has "scin: approached epidote"
-						and
-							not "gegno: left scin"
-							not "scin: avoided visit"
-
-			`To meet the other escort, several of the Scin step aside and reveal another. This one is wearing a long, orange robe with armor plating focused around their shoulders, completely at odds with the other Scin's heavier armor. Unlike the Vi, the remaining Scin look onward silently as the two have a small discussion, though it is more energetic than that of the other pair.`
-				to display
-					and
-						has "gegno: left scin"
-						has "scin: avoided visit"						
-
-			`	Expectedly, many of the non-affiliated civilian Gegno in the background steer clear of the event, but more than you would expect pause to acknowledge it, either with strange expressions or no expression at all. Minutes later, both the banded Vi and the robed Scin meet up with the <coordinator>, who steps up to you with an expectation of their own - to follow them.``
-			`	Whatever this is about, it seems to be important enough to involve both the Scin and the Vi. It is up to you if you want to pursue this any further; there's no telling what either of the factions think of you at this point.`
-			choice
-				`	(Follow the Gegno.)`
-					goto "main event"
-				`	(Decide against being a part of something involving the Scin and the Vi).`
-			`	You hesitate, and try to express your decision to the Gegno in front of you, hoping they will understand. Some of the Vi soldiers go silent again, and a couple begin snarling towards you. The robed Scin eagerly attempts to read your expressions, but it's the <coordinator> that steps forward once more, grunting. Though you've spent some time around them, it's hard to tell if they are angrily, or urging, a second reaction out of you.`
-			choice
-				`	"I want nothing to do with the Vi or the Scin."`
-					goto "no more factions"
-				`	(Change your mind and follow them.)`
-					goto "main event a"
-
-			label "main event a"
-				`	Flanked by the two escorting Gegno, you, the Vi, and the Scin are led by the <coordinator> deeper into the space station. Their respective groups keep a steady eye on the six of you, instead of the opposing faction they're at war with, until you're out of sight.`
-				`	As each minute of walking goes by, the station's size becomes even more apparent. What you have had access to so far is only a smaller portion of the extensive interior housing and branching cooridors that you're lead through. It's not uncommon that you pass a team of construction crew working on incomplete infrastructure, but it's clear that what they're working on was meant for far more Gegno.`
-				`	You eventually approach the completed core of the station, where the rest of it was built off of. Besides their occasionally loud breathing, the Gegno have been dead silent the entire time. With the halls only lit up by faint, eerie red lights, your group continues the march until you stop at a giant door.`
-				choice
-					`	(Follow the Gegno in.)`
-					`	(Let them enter ahead of you.)`
-				`	The door's design is a lot less about functionality and more representative - the size is unnecessary for even the largest Gegno, and several symbols and carvings decorate it. Beyond it is a massive, open chamber, surrounded by walls of rocks and minerals - not anything like the station interior you've traversed thus far.`
-				`	Despite the open space, it takes a few more minutes to get to the center of the chamber. There is a large table-like disc, and surrounding it are various seating placements. On the floor, an intricate carving expands outward every direction, having the appearance of numerous underground tunnels. In some ways, it is similar to when you were judged by the Gegno on their homeworld, but instead of on top of a massive tower, it's as if you're underground on a planet, even though you're in a space station.`
-				`	Ignoring their individual affiliations, the Gegno briefly perform some sort of traditional reenactment with one another, chanting and marching with intent. Around the central area, each of the five then rests separately from one another, and you're expected to do the same.`
-				choice
-					`	(Join them.)`
-						goto meeting
-					`	(Stay where I am.)`
-				`	In an awkward silence, the Gegno give you piercing gazes. It may not be physical pressure, but considering you're in this deep, your only option is to join them.`
-				
-				label meeting
-				`	The thud of more steps entering the chamber echoes, and you turn your head to see two more Gegno approaching - another Vi, and another Scin. Based on their getup, they appear to be of a higher status. Marching past the five of you, both step onto an elevated platform at the center of the room, facing their respective clansmen. They begin to have discussions, though instead of speaking continuously, it seems more like exchanging short statements and affirming them. You hear phrases that you have heard before, mainly during jobs, so you can venture a guess that they're talking about your work efforts.`
-				`	It's now your turn to acknowledge the Gegno, as the two "invite" you to stand with them. You do so, standing with them and forming a triangle-like formation around the center of the chamber. Both of them raise a hand and bite into it with their dominant teeth. The pair of Gegno that came here with the <coordinator> then approach, placing a small chalice between the three of you. Dark blood rushes from the Vi and Scin's hands into the chalice, and they away for something from you as well.`
-				choice
-					`	(Give them your blood.)`
-						goto "draw blood"
-					`	(Give them a credit chip.)`
-					`	(Don't give them anything)`
-						goto "no blood"
-						
-				`	The Gegno seem offended at your offer. The Vi breaths heavily out their nose, looking at you with a piercing glare. The Scin, at first, ponders your choice, but adapts a similar look of judgement. If they're bleeding for a cause, it makes sense that they would expect only the same from you.`
-				choice
-					`	(Give them blood.)`
-					`	(Refuse to give them blood.)`
-						goto "no blood"
-
-				label "draw blood"
-				`	You reach for a utility knife in your suit. The Gegno stare at you, in some sort of thought. Before you can make a cut, the Vi speaks out in their language to you, having you pause your action while they reach to their neck. Around it is a necklace of teeth, and they pluck one off of it, dropping it onto the table for you.`
-				`	The Scin looks at the Vi, then you, analyzing the situation. They flash their teeth at you, and think to themselves for a second. On their person is not one but two of the sickle-like weapons you have seen other Scin with before, and taking one of them, in a swift motion, they remove one of their own teeth and place it on the table.`
-				choice
-					`	(Use your knife).`
-					`	(Use the Vi's tooth to draw blood.)`
-						goto "vi tooth"
-					`	(Use the Scin's tooth to draw blood.)`
-						goto "scin tooth"
-
-				`	You decide against using one of their teeth, and cut your hand slightly to draw blood. While the Gegno observe your choice, they don't seem offended by it.`
-	
-				label "vi tooth"
-				action
-					set "vi: chose tooth"	
-				`	You use the Vi's tooth to draw blood from your hand. Though the Scin takes their tooth back, they don't seem offended, observing your choice in silence.`
-					goto "blood pact"
-
-				label "scin tooth"
-				action
-					set "scin: chose tooth"
-				`	You use the Scin's tooth to draw blood from your hand. The Vi remains silent, placing their tooth back on their necklace, although they retain eye contact with you.`
-				
-				label "blood pact"
-				`	Mixing together in the chalice is now your blood, the Vi's blood, and the Scin's blood. You can only assume that this means you've entered some sort of pact with them, and your witness is the <coordinator> and their fellow civilians. Now that you are looking at them again, they actually don't seem terribly interested in what just happened, and are quick to have you escorted out of the chamber, leaving the Vi and Scin behind.`
-				`	You eventually find yourself back at the spaceport, with the Vi and Scin soldiers now gone. Everything seems to have gone back to normal, but there's one major difference from when you had first arrived - the Vi and Scin factions have acknowledged your efforts, and any further actions you take with them will have permanent consequences.`
-					decline
-				
-				label "no blood"
-				`	You decide not to give any blood to the Gegno. You barely know them, and any choices you make 
-
-
-
-# mission "Condemnation"
-#	invisible
-#	landing
-#	source "Tschyss"
-#	to offer
-#		has "Gegno: Visting Vi: offered"
-#		has "Gegno: Visting Scin: offered"
-#		or
-#			"reputation: Gegno Vi" <= -100
-#			"reputation: Gegno Scin" <= -50			
-#	on offer
-#		conversation
-
-
-# Various Events will still happen in the background, changing Gegno space slightly, due to war.
-
-# mission "Foreign Spectator II"
-
-# Changes in Zydee's ownership/more ships introduced.
-
-# Vi take Yli?
-
-# Scin take Ilirco?
-
-
-
---------------------------------------------------------------------------------------------------------------
-
-# Job to get the player's toes to test the pond of other territory (based on rep with vi or scin, if rep is even, give player a choice, if both negative, it's just a decline). Marl unlocks introductory jobs to take gegno to faction planets (must be in Marl to do and complete.)
-
-# mission "Gegno: Passed Effort"
-
-# Continuing onward, having Gegno interaction missions for lore (teenager with model toy at Tschyss, etc..)

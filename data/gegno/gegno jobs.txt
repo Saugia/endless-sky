@@ -14,12 +14,24 @@
 # Test Job (Remove for Vanilla)
 
 mission "Gegno Mining Job Increase"
+	name "Gegno Mining Jobs ++"
+	description "Increases mining job condition by one."
 	job
 	repeat
 	source
 		attributes gegno mining
 	on complete
 		"gegno: mining jobs" ++
+
+mission "Gegno Mining Job Set To Ten"
+	name "Gegno Mining Jobs at 10"
+	description "Sets mining job condition to ten."
+	job
+	repeat
+	source
+		attributes gegno mining
+	on complete
+		"gegno: mining jobs" = 10
 
 # Mining Jobs
 
@@ -266,7 +278,7 @@ mission "Gegno Asteroid Mining - Silver"
 
 
 
-Mining Rush Missions (+10,000 for the rush)
+# Mining Rush Missions (+10,000 for the rush)
 
 mission "Gegno Asteroid Mining - Iron Rush"
 	job
@@ -548,7 +560,7 @@ mission "Gegno: Tschyss Workers [0]"
 	source "Tschyss"
 	passengers 8 2 .3
 	to offer
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		or
 			not "Gegno: Tschyss Workers [0]: offered"
 			random < 30
@@ -572,7 +584,7 @@ mission "Gegno: Tschyss Workers [1]"
 	passengers 10 4 .3
 	to offer
 		random < 30
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		not "event: gegno: tschyss recovery"
 	stopover "Ef Aourtdye"
 	on stopover
@@ -594,7 +606,7 @@ mission "Gegno: Tschyss Workers [2]"
 	passengers 14 6 .3
 	to offer
 		random < 30
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		not "event: gegno: tschyss recovery"
 	stopover "Ef Aourtdye"
 	on stopover
@@ -615,7 +627,7 @@ mission "Gegno: Tschyss Materials [0]"
 	source "Tschyss"
 	cargo "Industrial" 10 3 .3
 	to offer
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		or
 			not "Gegno: Tschyss Materials [0]: offered"
 			random < 30
@@ -640,7 +652,7 @@ mission "Gegno: Tschyss Materials [1]"
 	cargo "Industrial" 14 4 .3
 	to offer
 		random < 30
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		not "event: gegno: tschyss recovery"
 	stopover "Ef Aourtdye"
 	on stopover
@@ -662,7 +674,7 @@ mission "Gegno: Tschyss Materials [2]"
 	cargo "Industrial" 20 6 .3
 	to offer
 		random < 30
-		has "Tschyss Recovery Jobs: offered"
+		has "event: gegno: tschyss repairs"
 		not "event: gegno: tschyss recovery"
 	stopover "Ef Aourtdye"
 	on stopover

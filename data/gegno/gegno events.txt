@@ -127,15 +127,14 @@ event "gegno: early tschyss outfitter"
 # = needs edits
 
 
-mission "Test Mining Event"
-	description "Tests event. Not reveresable, Reload save."
+mission "Test Mining Event (Irreversible)"
+	description "Tests the event. Not reversible. Reload save."
 	job
 	source "Tschyss"
 	to complete
 		never
 	on accept
 		event "gegno: major miner event"
-		decline
 
 
 event "gegno: major miner event"
