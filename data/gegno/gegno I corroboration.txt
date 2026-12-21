@@ -129,7 +129,9 @@ mission "Foreign Spectator I"
 	to complete
 		never
 	to fail
-		has "Battle over Zydee: offered"
+		or
+			has "Battle over Zydee: offered"
+			has "event: gegno: vi occupy zydee"
 	on enter "Eogho"
 		fail
 		"gegno: encounters" ++

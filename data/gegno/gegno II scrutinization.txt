@@ -422,7 +422,7 @@ mission "Gegno: A Major Miner Incident"
 				"Coesite" 2
 	npc
 		government "Gegno"
-		personality derelict mute uninterested
+		personality waiting derelict mute uninterested
 		ship "Gypsum" "Syydei Tscheg"
 		on assist
 			set "gegno: crashed gypsum boarded"
@@ -707,7 +707,7 @@ mission "Gegno: Tschyss Recovers"
 				to display
 					"gegno: recovery jobs" <= 0
 			
-			`It's not long before activity in the spaceport returns to a quieter, casual pacing, though the presence of more Gegno overall remains apparent.`
+			`	It's not long before activity in the spaceport returns to a quieter, casual environment, though the presence of more Gegno overall remains apparent.`
 				decline
 
 
@@ -1091,12 +1091,12 @@ mission "Gegno of Ngozia"
 		conversation
 			`For the first day in your ship, the four strange Gegno stayed in their designated quarters, but are now doing anything but that. The leader is walking around your ship making strange poses as they look around. Following them is the murmurer, occasionally pausing and changing mantras. The remaining two constantly pick up and inspect different items before placing them back down in a random place.`
 			`	You try to get them to settle down, but your attempts are futile. Hopefully they don't break anything, if they haven't already, before you get them to their destination.`
-# Add more enters? One more?
+# Add more enters? One more? Move to complete insetad?
 
 	on complete
 		conversation
 			`In contrast to their behavior before, the Gegno neatly situate themselves at your airlock as you descend to a make-shift landing site at the planet's only inhabited location - a small district of buildings, spanning outward from three tall towers. Only a few Gegno await them outside your ship, a much quieter welcoming than you recieved on their home planet.`
-			`	Despite being within what could be considered their territory, the Gegno of this world are not Scin, but seem to be more civilians from their homeworld. Not only that, but among the civilians are separate groups wearing getups akin to the four you transported here.`
+			`	Despite being within what could be considered their territory, the Gegno of this world are not Scin, but seem to be more civilians from their homeworld. However, among the civilians are separate groups wearing getups akin to the four you transported here.`
 			`	The few workers present quietly lead you to the spaceport, which reminds you a bit of the one on Tschyss. It is haphazardly put together, built out of mismatched parts, though most infrastructure appears notably older to that of the station. The Gegno in it are less than enthused to receieve you, but they service your ship nonetheless before seeing you off-planet.`
 				flee
 
@@ -1348,7 +1348,7 @@ mission "Gegno Assistance - Hauling"
 
 			label "accept"
 			`	You do your best to communicate to the Gegno that you accept the job, motioning towards the request. The lead stares at you in silence for a moment, possibly not sure how to interpret your gestures. They tap a few times on the device, handing it over to you. A map on the tablet shows a destination, marking the desert factory world you've been to previously.`
-			`	Before you can say or do anything else, the Gegno has already begun marchings towards the others working in the area to assist them.`
+			`	Before you can say or do anything else, the Gegno has already begun marching towards the others working in the area to assist them.`
 				accept
 
 	on visit
@@ -1392,8 +1392,9 @@ mission "Gegno Assistance - Hauling II"
 				accept
 
 			label spaceport
-			`	The freighter moves out of your way once you start making a direct approach to the port in the mountainside, continuing to fly off towards the spanning deserts until it disappears over the horizon. Waiting for you on your landing pad is a crew of Gegno, as well several large land-based vehicles that look like they came out of a post-apocalyptic movie. Several times larger than some of the largest Earthen vehicles you know, they have several exhaust pipes jutting outward and giant segment with cargo bays of their own. As usual, the Gegno unload your ship with an efficiency far greater than you're used to. Once full, the vehicles roll away, one by one, towards the massive spanning highways that go off towards the deserts. It's a wonder how well-built the bridges are to support something as large and heavy as those carrying around raw materials.`
-			`	It's almost eerie how quiet it becomes now that the Gegno are gone, the only thing breaking the silence being a notification that you have been credited a payment of 80,000 credits.`
+			`	The freighter moves out of your way once you start making a direct approach to the port in the mountainside, continuing to fly off towards the spanning deserts until it disappears over the horizon. Waiting for you on your landing pad is a crew of Gegno, as well as a few large land-based vehicles that look like they came straight out of a post-apocalyptic movie. Several times larger than some of the largest Earthen vehicles you know, they have many exhaust pipes jutting outward and giant segments with cargo bays of their own.`
+			`	As usual, the Gegno unload your ship with an efficiency far greater than you're used to. Once full, the vehicles roll away, one by one, towards the massive spanning highways that go off towards the deserts. It's a wonder how well-built the bridges are to support transports that large.`
+			`	Once the Gegno leave the landing pad, you find that you have been credited a payment of 80,000 credits.`
 				decline
 	on decline
 		event "gegno: early tschyss outfitter" 21
@@ -1403,8 +1404,8 @@ mission "Gegno Assistance - Hauling II"
 		conversation
 			`It takes a moment for an unloading crew to show up, and when they do, you recognize them as part of the more lively bunch that were working on the construction deeper in the station. They converse with one another more than the Gegno on the factory world do, or at least more than you've seen so far. Some of them haul equipment away in carts, and others carry machinery by themselves, some of which seeming like it would be too heavy to carry at all.`
 			`	The hauling lead is standing by your ship, watching as the others do their work. They too seem a bit more enthusiastic. For no reason you can decipher, they randomly throw a fist at your ship, and you swear they left a dent in the side. You aren't sure if you're happy about that, but either way, the lead goes after the rest of the Gegno.`
+			`	On top of 80,000 credits for the mining work, you find you have been paid an additional 80,000 credits.`
 
-#	npc hauling lead dolomite
 
 mission "Gegno Assistance - Hauling IIIA"
 	name "Assistance on <destination>"
@@ -1425,7 +1426,7 @@ mission "Gegno Assistance - Hauling IIIA"
 				`	(See if you can offer them assistance.)`
 				`	(Leave it to the other Gegno.)`
 					decline
-			`	To the Gegno that show interest, the coordinator is handing out work orders physically written on a sheet of rock not too dissimilar from a piece of paper. When they see it is you next to approach them, they shuffle through the listings until they select a specific one and hand it to you. It has tally marks that add up to 30, but you can only guess what the rest of it says. There are some other etchings that look roughly like boxes and cylinders, but none of the writing around them makes any sense.`
+			`	To the Gegno that show interest, the coordinator is handing out work orders physically written, or perhaps carved, onto a sheet of rock not too dissimilar to a piece of paper. When they see it is you next to approach them, they shuffle through the listings until they select a specific one and hand it to you. It has tally marks that add up to 30, but you can only guess what the rest of it says. There are some other etchings that look roughly like boxes and cylinders, but none of the writing around them makes any sense.`
 			`	Before you wonder off, the Gegno grunts at you as if they forgot something, and pulls out their tablet. Thankfully, they show you the location of your task, being <destination>.`
 				accept
 
@@ -1540,11 +1541,11 @@ mission "Gegno Assistance - Hauling IV 1A"
 		dialog `As you leave the station, you notice a Gegno freight ship slowly following behind you. You aren't sure why - it could be that they're observing you for security purposes, or perhaps they're some sort of back-up in case the mission goes wrong.`
 
 	on defer
-		set "Gegno Assistance: Hauling IV 1A: deferred"
+		set "Gegno Assistance - Hauling IV 1A: deferred"
 	
 	npc
 		government "Gegno"
-		personality timid
+		personality escort timid
 		ship "Dolomite" "Tyh Dghyi"
 
 
@@ -1568,7 +1569,7 @@ mission "Gegno Assistance - Hauling IV 1B"
 			`	The captain of the ship, surveying the processes on-foot, is the same Gegno that accepted the two jobs alongside you. Though, you'd expect the cargo they're receiving to be more than what it is, given the extra tonnage in jobs they accepted. The cargo volume, and their presence here, starts to make it more clear. The 135 tons must not have been an extra job - it's the whole job. The work slate split the job into portions, in which you took 45 tons of it, and the other Gegno took the rest.`
 			choice
 				`	(Stay a moment to look at the Vi's world.)`
-				`	(Wrap things up and leave.`
+				`	(Wrap things up and leave.)`
 					goto leave
 			label world
 			`	Now that you can rest easy knowing everything is sorted out, you take a moment and look around at the Vi's world. Your ship rests on a rock formation angled almost sideways from a mountain, and below are jagged formations with cavernous gapes, with greenery not being uncommon. There are many Vi vehicles, some having crawler-like appearances, moving deeper into the planet's surface, and some leaving it with huge carts of freshly mined minerals. The amount of Vi in the spaceport is quite a lot, much more than that of the station. You wonder if all the Vi's worlds are this busy, but they don't give you the time.`
@@ -1598,7 +1599,7 @@ mission "Gegno Assistance - Hauling IV 1B"
 
 	npc
 		government "Gegno"
-		personality timid
+		personality escort timid
 		ship "Dolomite" "Tyh Dghyi"
 	npc
 		government "Gegno Vi"
@@ -1607,7 +1608,7 @@ mission "Gegno Assistance - Hauling IV 1B"
 		fleet "Vi Warfleet" 3
 	npc
 		government "Gegno Vi"
-		personality entering waiting
+		personality staying waiting
 		system "Scija"
 		fleet "Vi Warfleet" 2
 
@@ -1666,7 +1667,7 @@ mission "Gegno Assistance - Hauling IV 2A"
 
 	npc
 		government "Gegno"
-		personality timid
+		personality escort timid
 		ship "Dolomite" "Tyh Dghyi"
 
 
@@ -1702,7 +1703,7 @@ mission "Gegno Assistance - Hauling IV 2B"
 				launch
 	npc
 		government "Gegno"
-		personality timid
+		personality escort timid
 		ship "Dolomite" "Tyh Dghyi"
 	npc
 		government "Gegno Vi"
@@ -1711,7 +1712,7 @@ mission "Gegno Assistance - Hauling IV 2B"
 		fleet "Vi Warfleet" 3
 	npc
 		government "Gegno Vi"
-		personality entering waiting
+		personality staying waiting
 		system "Scija"
 		fleet "Vi Warfleet" 2
 
@@ -1731,8 +1732,8 @@ mission "Gegno Assistance - Hauling IV C"
 			has "Gegno Assistance - Hauling IV 2B: done"
 	on offer
 		conversation
-			`Something has happened. The sheer amount of ship traffic upon your return is unlike anything you have seen before. Several dozens of Gegno ships are constantly leaving or docking with the station, with many dozens more presently docked in the previously unused hangar. Upon leaving your ship, the interior is no different - there are almost hundreds of Gegno marching about. As typical, some speak little to one another, but a non-insignificant portion of the rest are very roudy or expressive.`
-			`	After passing through several crowds, you and the Gegno that followed you here meet up in the outfitter, where your combined cargo is hauled to. Beyond the team you're used to seeing, there are two more presently working, with the facility being just about complete.`
+			`Something has happened. The sheer amount of ship traffic upon your return is unlike anything you have seen before. Numerous Gegno ships are constantly leaving or docking with the station, with dozens more presently docked in previously unused hangar sections. Upon leaving your ship, the interior is no different - there are almost hundreds of Gegno marching about. As is typical, many speak little to one another, but a non-insignificant portion of the rest are very roudy or expressive.`
+			`	After passing through several crowds, you and the Gegno that followed you here meet up in the outfitter, where your combined cargo is hauled to. Beyond the team you're used to seeing, there are several more presently working, with the facility being just about complete.`
 			choice
 				`	(Search for the hauling coordinator.)`
 					goto search
